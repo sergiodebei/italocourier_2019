@@ -1,18 +1,22 @@
-$(document).ready(function() {
+function forEachEl(selector, fn) {
+    document.querySelectorAll(selector).forEach(fn);
+}
+
+document.addEventListener("DOMContentLoaded", function () {
 
     var colorsky = "#1a8bcb";
 
-    $(this).scrollTop(0);
+    window.scrollTo(0, 0);
 
     var hours = (new Date()).getHours();
     if(hours < 6 || hours >= 19){
         colorsky = "#1d4e69";
-        $("body").addClass("night");
-        for (i = 0; i < 100; i++){
-            $('.stars-wrapper').append("<div class='stars s" + i +"'></div>");
+        document.body.classList.add("night");
+        for (var i = 0; i < 100; i++){
+            forEachEl('.stars-wrapper', function (w) { w.insertAdjacentHTML('beforeend', "<div class='stars s" + i + "'></div>"); });
         }
     }else{
-        $("body").removeClass("night");
+        document.body.classList.remove("night");
     }
     
     function initMap() {
@@ -124,33 +128,31 @@ $(document).ready(function() {
     }
 
     // INIT
-    if ($('body').hasClass('page-home')) initMap();
+    if (document.body.classList.contains('page-home')) initMap();
 
-    $('.toggle_menu').click(function() {
-        // console.log('click');
-        $(this).toggleClass('active');
-        $('.magic').toggleClass('active');
+    forEachEl('.toggle_menu', function (el) {
+        el.addEventListener('click', function () {
+            el.classList.toggle('active');
+            forEachEl('.magic', function (m) { m.classList.toggle('active'); });
+        });
     });
 
-    $('.nav-item > a').click(function() {
-        // console.log('remove');
-        $('.magic').removeClass('active');
+    forEachEl('.nav-item > a', function (a) {
+        a.addEventListener('click', function () {
+            forEachEl('.magic', function (m) { m.classList.remove('active'); });
+        });
     });
 
 });
 
 
 if( document.querySelector(".auto-scroll-to-top") ) {
-    $(window).scroll(function(){
-        if($(this).scrollTop() > 200) {
-            $(".auto-scroll-to-top").addClass("visible");
-        } else {
-            $(".auto-scroll-to-top").removeClass("visible");
-        }
+    window.addEventListener('scroll', function () {
+        forEachEl('.auto-scroll-to-top', function (el) { el.classList.toggle('visible', window.scrollY > 200); });
     });
 
-    $(".auto-scroll-to-top").click(function(){
-        $("html, body").animate({scrollTop: 0}, 600);
+    forEachEl('.auto-scroll-to-top', function (el) {
+        el.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
     });
 }
 
