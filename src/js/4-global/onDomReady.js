@@ -97,9 +97,6 @@ $(document).ready(function() {
             }
         });
     
-        google.maps.event.addListener(map, 'zoom_changed', function() {
-            marker.setIcon(icon);
-        });
     
         google.maps.event.addDomListener(window, "resize", function() {
             var center = map.getCenter();
