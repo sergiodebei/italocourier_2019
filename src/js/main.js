@@ -1,8 +1,4 @@
-{
-  /* <span class="temperature-degree">34</span>
-var temperatureDegree = document.querySelector('.temperature-degree');
-temperatureDegree.textContent = '13'; */
-}
+var RAIN_CODES = [51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99];
 
 function setRain() {
   colorsky = "#4a7994";
@@ -19,47 +15,25 @@ function isHome() {
 
 if (isHome()) {
   window.addEventListener("load", function () {
-    var long = 4.7846749;
     var lat = 52.4127875;
-
-    // var options = {
-    //     enableHighAccuracy: true,
-    //     timeout: 5000,
-    //     maximumAge: 0
-    // };
-
-    // function success(pos) {
-    //     var crd = pos.coords;
-    //     console.log(crd);
-    // }
-
-    // function error(err) {
-    // }
-
-    // if(navigator.geolocation) {
-    //     navigator.geolocation.getCurrentPosition(success, error, options);
-    // }
-
-    var proxy = "https://cors-anywhere.herokuapp.com/";
+    var long = 4.7846749;
     var api =
-      proxy +
-      "https://api.darksky.net/forecast/51f1f9da9836124aa7303ee8ee2daa24/" +
+      "https://api.open-meteo.com/v1/forecast?latitude=" +
       lat +
-      "," +
-      long;
+      "&longitude=" +
+      long +
+      "&current=weather_code";
 
     fetch(api)
       .then(function (response) {
-        if (response.status !== 200) {
+        if (!response.ok) {
           console.log(
             "Looks like there was a problem. Status Code: " + response.status
           );
           return;
         }
-        // Examine the text in the response
-        response.json().then(function (data) {
-          // console.log(data);
-          if (data.daily.icon == "rain") {
+        return response.json().then(function (data) {
+          if (RAIN_CODES.indexOf(data.current.weather_code) !== -1) {
             setRain();
           }
         });
