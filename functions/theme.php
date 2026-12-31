@@ -104,9 +104,4 @@ class StarterSite extends TimberSite {
 
 }
 
-/* functions.php */
-if (class_exists('Timber')){
-    Timber::$cache = false;
-}
-
 new StarterSite();
