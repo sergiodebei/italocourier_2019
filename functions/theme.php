@@ -98,7 +98,9 @@ class StarterSite extends TimberSite {
 
 	// Add svg image support
 	function cc_mime_types($mimes) {
-		$mimes['svg'] = 'image/svg+xml';
+		if ( current_user_can( 'manage_options' ) ) {
+			$mimes['svg'] = 'image/svg+xml';
+		}
 		return $mimes;
     }
 
