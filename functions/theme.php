@@ -30,7 +30,6 @@ class StarterSite extends TimberSite {
         });
         }
 
-        // define('BASEURL', WP_HOME);
         add_action( 'init', array($this, 'add_menu_support') );
         add_action( 'init', array($this, 'register_my_menus') );
         add_action( 'init', array($this, 'add_thumbnails_support') );
@@ -64,11 +63,9 @@ class StarterSite extends TimberSite {
     function add_to_context( $context ) {
         $context['menu'] = new TimberMenu('primary-menu');
         $context['site'] = $this;
-        // $context['site']->url = BASEURL . '';
         $context['site']->assets = './assets/';
         $context['site']->is_home = is_front_page();
         $context['options'] = get_fields('options');
-        // $context['currentlanguage'] = pll_current_language();
         return $context;
     }
 
