@@ -6,7 +6,7 @@ html {
 
 body {
   margin: 0;
-  font: 16px/1 sans-serif;
+  font: 16px / 1 sans-serif;
   -moz-osx-font-smoothing: grayscale;
   -webkit-font-smoothing: antialiased;
 }
@@ -30,9 +30,8 @@ strong {
 
 a, button {
   color: inherit;
-  -webkit-transition: .3s;
-  -o-transition: .3s;
-  transition: .3s;
+  -webkit-transition: 0.3s;
+  transition: 0.3s;
 }
 
 a {
@@ -115,7 +114,6 @@ body {
 a {
   text-decoration: none;
 }
-
 a:hover {
   text-decoration: underline;
 }
@@ -158,35 +156,30 @@ main {
   min-height: 100px;
   overflow: hidden;
 }
-
 .row:after {
   display: block;
   clear: both;
-  content: '';
+  content: "";
 }
 
 .row {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
-  -webkit-flex-wrap: wrap;
-      -ms-flex-wrap: wrap;
-          flex-wrap: wrap;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
 }
-
 .row + .row {
   margin-top: 3%;
 }
 
-[class^="col-"] {
+[class^=col-] {
   float: left;
   margin-right: 3%;
   -webkit-box-sizing: border-box;
   box-sizing: border-box;
 }
-
-[class^="col-"]:last-child {
+[class^=col-]:last-child {
   margin-right: 0%;
 }
 
@@ -194,7 +187,6 @@ main {
   max-width: 1000px;
   margin: 0 auto;
 }
-
 @media only screen and (max-width: 1000px) {
   .container, .cb {
     margin: 0 2rem;
@@ -206,16 +198,15 @@ section {
 }
 
 .col-m-4 {
-  width: 31.33333%;
+  width: 100% / 3-24% / 12;
 }
-
 .col-m-4:nth-child(3n) {
   margin-right: 0%;
 }
 
 @media only screen and (max-width: 800px) {
   .col-m-4 {
-    width: 48.5%;
+    width: 100% / 2-18% / 12;
     margin-right: 3%;
   }
   .col-m-4:nth-child(3n) {
@@ -225,7 +216,6 @@ section {
     margin-right: 0%;
   }
 }
-
 @media only screen and (max-width: 500px) {
   .col-4 {
     width: 100%;
@@ -235,11 +225,9 @@ section {
     margin-right: 0%;
   }
 }
-
 .col-m-6 {
-  width: 48.5%;
+  width: 100% / 2-18% / 12;
 }
-
 .col-m-6:nth-child(2n) {
   margin-right: 0%;
 }
@@ -256,7 +244,6 @@ section {
     opacity: 1;
   }
 }
-
 @keyframes fadeIn {
   from {
     opacity: 0;
@@ -265,7 +252,6 @@ section {
     opacity: 1;
   }
 }
-
 @-webkit-keyframes fadeOut {
   from {
     opacity: 1;
@@ -274,7 +260,6 @@ section {
     opacity: 0.4;
   }
 }
-
 @keyframes fadeIn {
   from {
     opacity: 1;
@@ -283,7 +268,6 @@ section {
     opacity: 0.4;
   }
 }
-
 html {
   font-size: 62.5%;
 }
@@ -298,12 +282,10 @@ body {
   font-family: "Roboto", sans-serif;
   line-height: 2.2rem;
   font-style: normal;
-  font-size: 16px;
-  /* currently ems cause chrome bug misinterpreting rems on body element */
+  font-size: 16px; /* currently ems cause chrome bug misinterpreting rems on body element */
   text-transform: none;
   color: #000000;
 }
-
 @media only screen and (max-width: 515px) {
   body {
     font-size: 14px;
@@ -315,7 +297,6 @@ body {
     font-size: 14px;
   }
 }
-
 h1, h2, h3, h4, h5, h6 {
   font-family: "Poppins", sans-serif;
 }
@@ -334,10 +315,8 @@ a {
   color: #1a8bcb;
   text-decoration: none;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 a:hover {
   text-decoration: none;
   color: #1d4e69;
@@ -370,24 +349,19 @@ a:hover {
 
 .centerthecontent {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
       -ms-flex-direction: column;
           flex-direction: column;
   -webkit-box-flex: 1;
-  -webkit-flex-grow: 1;
       -ms-flex-positive: 1;
           flex-grow: 1;
 }
@@ -395,30 +369,24 @@ a:hover {
 .centered {
   text-align: center;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
 }
 
 .auto-scroll-to-top {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   border-radius: 4px;
@@ -427,7 +395,6 @@ a:hover {
   -webkit-box-shadow: 0 5px 0 #e6e6e6;
           box-shadow: 0 5px 0 #e6e6e6;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
   cursor: pointer;
   width: 37px;
@@ -439,13 +406,11 @@ a:hover {
   color: #fff;
   font-size: 24px;
 }
-
 .auto-scroll-to-top svg {
   height: 24px;
   fill: white;
   padding: 0 1px;
 }
-
 .auto-scroll-to-top:hover {
   background-color: #257cac;
   -webkit-box-shadow: 0 2px 0 #ede7b3;
@@ -454,11 +419,9 @@ a:hover {
   -ms-transform: translateY(3px);
       transform: translateY(3px);
 }
-
 .auto-scroll-to-top.visible {
   right: 10px;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 
@@ -467,7 +430,6 @@ a:hover {
     bottom: 79px;
   }
 }
-
 .button, .btn {
   text-transform: uppercase;
   padding: 7px 15px;
@@ -478,11 +440,9 @@ a:hover {
   color: white;
   font-size: 13px;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
   width: 165px;
@@ -490,10 +450,8 @@ a:hover {
           box-shadow: 0 5px 0 #f3f3ee;
   font-family: "Poppins", sans-serif;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 .button:hover, .btn:hover {
   background-color: #1d4e69;
   border: 1px solid #1d4e69;
@@ -521,7 +479,6 @@ a:hover {
     margin-left: 100%;
   }
 }
-
 @keyframes animateCloud {
   0% {
     margin-left: -1000px;
@@ -530,7 +487,6 @@ a:hover {
     margin-left: 100%;
   }
 }
-
 .cloud {
   position: absolute;
   color: #ccc;
@@ -538,12 +494,10 @@ a:hover {
   animation: animateCloud 100s linear infinite;
   opacity: 0.6;
 }
-
 .cloud.cloud1 {
   top: 10%;
   font-size: 6em;
 }
-
 .cloud.cloud2 {
   top: 20%;
   font-size: 3em;
@@ -553,7 +507,6 @@ a:hover {
   animation: animateCloud 60s linear infinite;
   opacity: 0.3;
 }
-
 .cloud.cloud3 {
   top: 25%;
   font-size: 5em;
@@ -575,7 +528,6 @@ a:hover {
     font-size: 3em;
   }
 }
-
 /* ==========================================================================
    Lightning
    ========================================================================== */
@@ -592,7 +544,6 @@ a:hover {
   -moz-filter: brightness(3);
   z-index: -1;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 
@@ -622,7 +573,6 @@ a:hover {
     opacity: 0;
   }
 }
-
 @keyframes flash {
   from {
     opacity: 0;
@@ -643,7 +593,6 @@ a:hover {
     opacity: 0;
   }
 }
-
 /* ==========================================================================
     Rain
     ========================================================================== */
@@ -666,811 +615,811 @@ a:hover {
 }
 
 .rain-0 {
-  left: 40%;
-  animation: kdcanoa 6s -0.65556s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.65556s linear infinite;
-  -moz-animation: kdcanoa 6s -0.65556s linear infinite;
-  -ms-animation: kdcanoa 6s -0.65556s linear infinite;
+  left: 37%;
+  animation: kdcanoa 5s -77 / 89s linear infinite;
+  -webkit-animation: kdcanoa 5s -77 / 89s linear infinite;
+  -moz-animation: kdcanoa 5s -77 / 89s linear infinite;
+  -ms-animation: kdcanoa 5s -77 / 89s linear infinite;
 }
 
 .rain-1 {
-  left: 10%;
-  animation: kdcanoa 5s -0.69474s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.69474s linear infinite;
-  -moz-animation: kdcanoa 5s -0.69474s linear infinite;
-  -ms-animation: kdcanoa 5s -0.69474s linear infinite;
+  left: 35%;
+  animation: kdcanoa 6s -6 / 21s linear infinite;
+  -webkit-animation: kdcanoa 6s -6 / 21s linear infinite;
+  -moz-animation: kdcanoa 6s -6 / 21s linear infinite;
+  -ms-animation: kdcanoa 6s -6 / 21s linear infinite;
 }
 
 .rain-2 {
-  left: 49%;
-  animation: kdcanoa 6s -1.41667s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.41667s linear infinite;
-  -moz-animation: kdcanoa 6s -1.41667s linear infinite;
-  -ms-animation: kdcanoa 6s -1.41667s linear infinite;
+  left: 70%;
+  animation: kdcanoa 6s -60 / 14s linear infinite;
+  -webkit-animation: kdcanoa 6s -60 / 14s linear infinite;
+  -moz-animation: kdcanoa 6s -60 / 14s linear infinite;
+  -ms-animation: kdcanoa 6s -60 / 14s linear infinite;
 }
 
 .rain-3 {
-  left: 37%;
-  animation: kdcanoa 3s -0.16667s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.16667s linear infinite;
-  -moz-animation: kdcanoa 3s -0.16667s linear infinite;
-  -ms-animation: kdcanoa 3s -0.16667s linear infinite;
+  left: 42%;
+  animation: kdcanoa 3s -100 / 20s linear infinite;
+  -webkit-animation: kdcanoa 3s -100 / 20s linear infinite;
+  -moz-animation: kdcanoa 3s -100 / 20s linear infinite;
+  -ms-animation: kdcanoa 3s -100 / 20s linear infinite;
 }
 
 .rain-4 {
-  left: 57%;
-  animation: kdcanoa 2s -2.64706s linear infinite;
-  -webkit-animation: kdcanoa 2s -2.64706s linear infinite;
-  -moz-animation: kdcanoa 2s -2.64706s linear infinite;
-  -ms-animation: kdcanoa 2s -2.64706s linear infinite;
+  left: 89%;
+  animation: kdcanoa 5s -96 / 67s linear infinite;
+  -webkit-animation: kdcanoa 5s -96 / 67s linear infinite;
+  -moz-animation: kdcanoa 5s -96 / 67s linear infinite;
+  -ms-animation: kdcanoa 5s -96 / 67s linear infinite;
 }
 
 .rain-5 {
-  left: 88%;
-  animation: kdcanoa 4s -1.28571s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.28571s linear infinite;
-  -moz-animation: kdcanoa 4s -1.28571s linear infinite;
-  -ms-animation: kdcanoa 4s -1.28571s linear infinite;
+  left: 77%;
+  animation: kdcanoa 4s -85 / 72s linear infinite;
+  -webkit-animation: kdcanoa 4s -85 / 72s linear infinite;
+  -moz-animation: kdcanoa 4s -85 / 72s linear infinite;
+  -ms-animation: kdcanoa 4s -85 / 72s linear infinite;
 }
 
 .rain-6 {
-  left: 58%;
-  animation: kdcanoa 4s -1.89362s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.89362s linear infinite;
-  -moz-animation: kdcanoa 4s -1.89362s linear infinite;
-  -ms-animation: kdcanoa 4s -1.89362s linear infinite;
+  left: 81%;
+  animation: kdcanoa 2s -63 / 11s linear infinite;
+  -webkit-animation: kdcanoa 2s -63 / 11s linear infinite;
+  -moz-animation: kdcanoa 2s -63 / 11s linear infinite;
+  -ms-animation: kdcanoa 2s -63 / 11s linear infinite;
 }
 
 .rain-7 {
-  left: 68%;
-  animation: kdcanoa 5s -1.12941s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.12941s linear infinite;
-  -moz-animation: kdcanoa 5s -1.12941s linear infinite;
-  -ms-animation: kdcanoa 5s -1.12941s linear infinite;
+  left: 46%;
+  animation: kdcanoa 4s -45 / 85s linear infinite;
+  -webkit-animation: kdcanoa 4s -45 / 85s linear infinite;
+  -moz-animation: kdcanoa 4s -45 / 85s linear infinite;
+  -ms-animation: kdcanoa 4s -45 / 85s linear infinite;
 }
 
 .rain-8 {
-  left: 4%;
-  animation: kdcanoa 5s -8.7s linear infinite;
-  -webkit-animation: kdcanoa 5s -8.7s linear infinite;
-  -moz-animation: kdcanoa 5s -8.7s linear infinite;
-  -ms-animation: kdcanoa 5s -8.7s linear infinite;
+  left: 87%;
+  animation: kdcanoa 4s -100 / 90s linear infinite;
+  -webkit-animation: kdcanoa 4s -100 / 90s linear infinite;
+  -moz-animation: kdcanoa 4s -100 / 90s linear infinite;
+  -ms-animation: kdcanoa 4s -100 / 90s linear infinite;
 }
 
 .rain-9 {
-  left: 86%;
-  animation: kdcanoa 6s -0.23684s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.23684s linear infinite;
-  -moz-animation: kdcanoa 6s -0.23684s linear infinite;
-  -ms-animation: kdcanoa 6s -0.23684s linear infinite;
+  left: 78%;
+  animation: kdcanoa 6s -22 / 87s linear infinite;
+  -webkit-animation: kdcanoa 6s -22 / 87s linear infinite;
+  -moz-animation: kdcanoa 6s -22 / 87s linear infinite;
+  -ms-animation: kdcanoa 6s -22 / 87s linear infinite;
 }
 
 .rain-10 {
-  left: 57%;
-  animation: kdcanoa 5s -11.42857s linear infinite;
-  -webkit-animation: kdcanoa 5s -11.42857s linear infinite;
-  -moz-animation: kdcanoa 5s -11.42857s linear infinite;
-  -ms-animation: kdcanoa 5s -11.42857s linear infinite;
+  left: 83%;
+  animation: kdcanoa 5s -34 / 79s linear infinite;
+  -webkit-animation: kdcanoa 5s -34 / 79s linear infinite;
+  -moz-animation: kdcanoa 5s -34 / 79s linear infinite;
+  -ms-animation: kdcanoa 5s -34 / 79s linear infinite;
 }
 
 .rain-11 {
-  left: 25%;
-  animation: kdcanoa 5s -0.88406s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.88406s linear infinite;
-  -moz-animation: kdcanoa 5s -0.88406s linear infinite;
-  -ms-animation: kdcanoa 5s -0.88406s linear infinite;
+  left: 30%;
+  animation: kdcanoa 2s -85 / 52s linear infinite;
+  -webkit-animation: kdcanoa 2s -85 / 52s linear infinite;
+  -moz-animation: kdcanoa 2s -85 / 52s linear infinite;
+  -ms-animation: kdcanoa 2s -85 / 52s linear infinite;
 }
 
 .rain-12 {
-  left: 26%;
-  animation: kdcanoa 5s -0.24051s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.24051s linear infinite;
-  -moz-animation: kdcanoa 5s -0.24051s linear infinite;
-  -ms-animation: kdcanoa 5s -0.24051s linear infinite;
+  left: 62%;
+  animation: kdcanoa 5s -86 / 47s linear infinite;
+  -webkit-animation: kdcanoa 5s -86 / 47s linear infinite;
+  -moz-animation: kdcanoa 5s -86 / 47s linear infinite;
+  -ms-animation: kdcanoa 5s -86 / 47s linear infinite;
 }
 
 .rain-13 {
-  left: 28%;
-  animation: kdcanoa 4s -1.525s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.525s linear infinite;
-  -moz-animation: kdcanoa 4s -1.525s linear infinite;
-  -ms-animation: kdcanoa 4s -1.525s linear infinite;
+  left: 84%;
+  animation: kdcanoa 4s -53 / 34s linear infinite;
+  -webkit-animation: kdcanoa 4s -53 / 34s linear infinite;
+  -moz-animation: kdcanoa 4s -53 / 34s linear infinite;
+  -ms-animation: kdcanoa 4s -53 / 34s linear infinite;
 }
 
 .rain-14 {
-  left: 11%;
-  animation: kdcanoa 3s -10s linear infinite;
-  -webkit-animation: kdcanoa 3s -10s linear infinite;
-  -moz-animation: kdcanoa 3s -10s linear infinite;
-  -ms-animation: kdcanoa 3s -10s linear infinite;
+  left: 21%;
+  animation: kdcanoa 3s -35 / 47s linear infinite;
+  -webkit-animation: kdcanoa 3s -35 / 47s linear infinite;
+  -moz-animation: kdcanoa 3s -35 / 47s linear infinite;
+  -ms-animation: kdcanoa 3s -35 / 47s linear infinite;
 }
 
 .rain-15 {
-  left: 25%;
-  animation: kdcanoa 3s -1.29508s linear infinite;
-  -webkit-animation: kdcanoa 3s -1.29508s linear infinite;
-  -moz-animation: kdcanoa 3s -1.29508s linear infinite;
-  -ms-animation: kdcanoa 3s -1.29508s linear infinite;
+  left: 36%;
+  animation: kdcanoa 3s -98 / 90s linear infinite;
+  -webkit-animation: kdcanoa 3s -98 / 90s linear infinite;
+  -moz-animation: kdcanoa 3s -98 / 90s linear infinite;
+  -ms-animation: kdcanoa 3s -98 / 90s linear infinite;
 }
 
 .rain-16 {
-  left: 89%;
-  animation: kdcanoa 3s -0.2381s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.2381s linear infinite;
-  -moz-animation: kdcanoa 3s -0.2381s linear infinite;
-  -ms-animation: kdcanoa 3s -0.2381s linear infinite;
+  left: 63%;
+  animation: kdcanoa 5s -81 / 58s linear infinite;
+  -webkit-animation: kdcanoa 5s -81 / 58s linear infinite;
+  -moz-animation: kdcanoa 5s -81 / 58s linear infinite;
+  -ms-animation: kdcanoa 5s -81 / 58s linear infinite;
 }
 
 .rain-17 {
-  left: 51%;
-  animation: kdcanoa 6s -1.05952s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.05952s linear infinite;
-  -moz-animation: kdcanoa 6s -1.05952s linear infinite;
-  -ms-animation: kdcanoa 6s -1.05952s linear infinite;
+  left: 3%;
+  animation: kdcanoa 4s -25 / 68s linear infinite;
+  -webkit-animation: kdcanoa 4s -25 / 68s linear infinite;
+  -moz-animation: kdcanoa 4s -25 / 68s linear infinite;
+  -ms-animation: kdcanoa 4s -25 / 68s linear infinite;
 }
 
 .rain-18 {
-  left: 60%;
-  animation: kdcanoa 2s -0.54902s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.54902s linear infinite;
-  -moz-animation: kdcanoa 2s -0.54902s linear infinite;
-  -ms-animation: kdcanoa 2s -0.54902s linear infinite;
+  left: 88%;
+  animation: kdcanoa 5s -66 / 10s linear infinite;
+  -webkit-animation: kdcanoa 5s -66 / 10s linear infinite;
+  -moz-animation: kdcanoa 5s -66 / 10s linear infinite;
+  -ms-animation: kdcanoa 5s -66 / 10s linear infinite;
 }
 
 .rain-19 {
-  left: 80%;
-  animation: kdcanoa 2s -2.14815s linear infinite;
-  -webkit-animation: kdcanoa 2s -2.14815s linear infinite;
-  -moz-animation: kdcanoa 2s -2.14815s linear infinite;
-  -ms-animation: kdcanoa 2s -2.14815s linear infinite;
+  left: 26%;
+  animation: kdcanoa 4s -48 / 22s linear infinite;
+  -webkit-animation: kdcanoa 4s -48 / 22s linear infinite;
+  -moz-animation: kdcanoa 4s -48 / 22s linear infinite;
+  -ms-animation: kdcanoa 4s -48 / 22s linear infinite;
 }
 
 .rain-20 {
-  left: 9%;
-  animation: kdcanoa 5s -0.66667s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.66667s linear infinite;
-  -moz-animation: kdcanoa 5s -0.66667s linear infinite;
-  -ms-animation: kdcanoa 5s -0.66667s linear infinite;
+  left: 87%;
+  animation: kdcanoa 5s -21 / 10s linear infinite;
+  -webkit-animation: kdcanoa 5s -21 / 10s linear infinite;
+  -moz-animation: kdcanoa 5s -21 / 10s linear infinite;
+  -ms-animation: kdcanoa 5s -21 / 10s linear infinite;
 }
 
 .rain-21 {
-  left: 88%;
-  animation: kdcanoa 2s -3.63636s linear infinite;
-  -webkit-animation: kdcanoa 2s -3.63636s linear infinite;
-  -moz-animation: kdcanoa 2s -3.63636s linear infinite;
-  -ms-animation: kdcanoa 2s -3.63636s linear infinite;
+  left: 81%;
+  animation: kdcanoa 3s -98 / 58s linear infinite;
+  -webkit-animation: kdcanoa 3s -98 / 58s linear infinite;
+  -moz-animation: kdcanoa 3s -98 / 58s linear infinite;
+  -ms-animation: kdcanoa 3s -98 / 58s linear infinite;
 }
 
 .rain-22 {
-  left: 82%;
-  animation: kdcanoa 5s -4.11111s linear infinite;
-  -webkit-animation: kdcanoa 5s -4.11111s linear infinite;
-  -moz-animation: kdcanoa 5s -4.11111s linear infinite;
-  -ms-animation: kdcanoa 5s -4.11111s linear infinite;
+  left: 58%;
+  animation: kdcanoa 5s -26 / 58s linear infinite;
+  -webkit-animation: kdcanoa 5s -26 / 58s linear infinite;
+  -moz-animation: kdcanoa 5s -26 / 58s linear infinite;
+  -ms-animation: kdcanoa 5s -26 / 58s linear infinite;
 }
 
 .rain-23 {
-  left: 35%;
-  animation: kdcanoa 2s -0.12195s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.12195s linear infinite;
-  -moz-animation: kdcanoa 2s -0.12195s linear infinite;
-  -ms-animation: kdcanoa 2s -0.12195s linear infinite;
+  left: 6%;
+  animation: kdcanoa 6s -27 / 93s linear infinite;
+  -webkit-animation: kdcanoa 6s -27 / 93s linear infinite;
+  -moz-animation: kdcanoa 6s -27 / 93s linear infinite;
+  -ms-animation: kdcanoa 6s -27 / 93s linear infinite;
 }
 
 .rain-24 {
-  left: 14%;
-  animation: kdcanoa 3s -1.10811s linear infinite;
-  -webkit-animation: kdcanoa 3s -1.10811s linear infinite;
-  -moz-animation: kdcanoa 3s -1.10811s linear infinite;
-  -ms-animation: kdcanoa 3s -1.10811s linear infinite;
+  left: 49%;
+  animation: kdcanoa 5s -49 / 98s linear infinite;
+  -webkit-animation: kdcanoa 5s -49 / 98s linear infinite;
+  -moz-animation: kdcanoa 5s -49 / 98s linear infinite;
+  -ms-animation: kdcanoa 5s -49 / 98s linear infinite;
 }
 
 .rain-25 {
-  left: 14%;
-  animation: kdcanoa 6s -10.71429s linear infinite;
-  -webkit-animation: kdcanoa 6s -10.71429s linear infinite;
-  -moz-animation: kdcanoa 6s -10.71429s linear infinite;
-  -ms-animation: kdcanoa 6s -10.71429s linear infinite;
+  left: 34%;
+  animation: kdcanoa 2s -74 / 83s linear infinite;
+  -webkit-animation: kdcanoa 2s -74 / 83s linear infinite;
+  -moz-animation: kdcanoa 2s -74 / 83s linear infinite;
+  -ms-animation: kdcanoa 2s -74 / 83s linear infinite;
 }
 
 .rain-26 {
-  left: 25%;
-  animation: kdcanoa 3s -5.16667s linear infinite;
-  -webkit-animation: kdcanoa 3s -5.16667s linear infinite;
-  -moz-animation: kdcanoa 3s -5.16667s linear infinite;
-  -ms-animation: kdcanoa 3s -5.16667s linear infinite;
+  left: 76%;
+  animation: kdcanoa 4s -56 / 22s linear infinite;
+  -webkit-animation: kdcanoa 4s -56 / 22s linear infinite;
+  -moz-animation: kdcanoa 4s -56 / 22s linear infinite;
+  -ms-animation: kdcanoa 4s -56 / 22s linear infinite;
 }
 
 .rain-27 {
-  left: 13%;
-  animation: kdcanoa 5s -0.9375s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.9375s linear infinite;
-  -moz-animation: kdcanoa 5s -0.9375s linear infinite;
-  -ms-animation: kdcanoa 5s -0.9375s linear infinite;
+  left: 21%;
+  animation: kdcanoa 6s -75 / 61s linear infinite;
+  -webkit-animation: kdcanoa 6s -75 / 61s linear infinite;
+  -moz-animation: kdcanoa 6s -75 / 61s linear infinite;
+  -ms-animation: kdcanoa 6s -75 / 61s linear infinite;
 }
 
 .rain-28 {
-  left: 35%;
-  animation: kdcanoa 6s -1.09302s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.09302s linear infinite;
-  -moz-animation: kdcanoa 6s -1.09302s linear infinite;
-  -ms-animation: kdcanoa 6s -1.09302s linear infinite;
+  left: 12%;
+  animation: kdcanoa 3s -1 / 27s linear infinite;
+  -webkit-animation: kdcanoa 3s -1 / 27s linear infinite;
+  -moz-animation: kdcanoa 3s -1 / 27s linear infinite;
+  -ms-animation: kdcanoa 3s -1 / 27s linear infinite;
 }
 
 .rain-29 {
-  left: 55%;
-  animation: kdcanoa 5s -1.11364s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.11364s linear infinite;
-  -moz-animation: kdcanoa 5s -1.11364s linear infinite;
-  -ms-animation: kdcanoa 5s -1.11364s linear infinite;
+  left: 10%;
+  animation: kdcanoa 3s -19 / 81s linear infinite;
+  -webkit-animation: kdcanoa 3s -19 / 81s linear infinite;
+  -moz-animation: kdcanoa 3s -19 / 81s linear infinite;
+  -ms-animation: kdcanoa 3s -19 / 81s linear infinite;
 }
 
 .rain-30 {
-  left: 17%;
-  animation: kdcanoa 2s -0.73737s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.73737s linear infinite;
-  -moz-animation: kdcanoa 2s -0.73737s linear infinite;
-  -ms-animation: kdcanoa 2s -0.73737s linear infinite;
+  left: 12%;
+  animation: kdcanoa 5s -58 / 55s linear infinite;
+  -webkit-animation: kdcanoa 5s -58 / 55s linear infinite;
+  -moz-animation: kdcanoa 5s -58 / 55s linear infinite;
+  -ms-animation: kdcanoa 5s -58 / 55s linear infinite;
 }
 
 .rain-31 {
-  left: 51%;
-  animation: kdcanoa 5s -6.77778s linear infinite;
-  -webkit-animation: kdcanoa 5s -6.77778s linear infinite;
-  -moz-animation: kdcanoa 5s -6.77778s linear infinite;
-  -ms-animation: kdcanoa 5s -6.77778s linear infinite;
+  left: 69%;
+  animation: kdcanoa 3s -73 / 47s linear infinite;
+  -webkit-animation: kdcanoa 3s -73 / 47s linear infinite;
+  -moz-animation: kdcanoa 3s -73 / 47s linear infinite;
+  -ms-animation: kdcanoa 3s -73 / 47s linear infinite;
 }
 
 .rain-32 {
-  left: 38%;
-  animation: kdcanoa 2s -2.89286s linear infinite;
-  -webkit-animation: kdcanoa 2s -2.89286s linear infinite;
-  -moz-animation: kdcanoa 2s -2.89286s linear infinite;
-  -ms-animation: kdcanoa 2s -2.89286s linear infinite;
+  left: 64%;
+  animation: kdcanoa 5s -68 / 62s linear infinite;
+  -webkit-animation: kdcanoa 5s -68 / 62s linear infinite;
+  -moz-animation: kdcanoa 5s -68 / 62s linear infinite;
+  -ms-animation: kdcanoa 5s -68 / 62s linear infinite;
 }
 
 .rain-33 {
-  left: 23%;
-  animation: kdcanoa 4s -1.06593s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.06593s linear infinite;
-  -moz-animation: kdcanoa 4s -1.06593s linear infinite;
-  -ms-animation: kdcanoa 4s -1.06593s linear infinite;
+  left: 40%;
+  animation: kdcanoa 3s -14 / 13s linear infinite;
+  -webkit-animation: kdcanoa 3s -14 / 13s linear infinite;
+  -moz-animation: kdcanoa 3s -14 / 13s linear infinite;
+  -ms-animation: kdcanoa 3s -14 / 13s linear infinite;
 }
 
 .rain-34 {
-  left: 80%;
-  animation: kdcanoa 4s -0.15254s linear infinite;
-  -webkit-animation: kdcanoa 4s -0.15254s linear infinite;
-  -moz-animation: kdcanoa 4s -0.15254s linear infinite;
-  -ms-animation: kdcanoa 4s -0.15254s linear infinite;
+  left: 88%;
+  animation: kdcanoa 6s -32 / 31s linear infinite;
+  -webkit-animation: kdcanoa 6s -32 / 31s linear infinite;
+  -moz-animation: kdcanoa 6s -32 / 31s linear infinite;
+  -ms-animation: kdcanoa 6s -32 / 31s linear infinite;
 }
 
 .rain-35 {
-  left: 33%;
-  animation: kdcanoa 2s -0.43478s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.43478s linear infinite;
-  -moz-animation: kdcanoa 2s -0.43478s linear infinite;
-  -ms-animation: kdcanoa 2s -0.43478s linear infinite;
+  left: 36%;
+  animation: kdcanoa 5s -67 / 9s linear infinite;
+  -webkit-animation: kdcanoa 5s -67 / 9s linear infinite;
+  -moz-animation: kdcanoa 5s -67 / 9s linear infinite;
+  -ms-animation: kdcanoa 5s -67 / 9s linear infinite;
 }
 
 .rain-36 {
-  left: 36%;
-  animation: kdcanoa 2s -1.42105s linear infinite;
-  -webkit-animation: kdcanoa 2s -1.42105s linear infinite;
-  -moz-animation: kdcanoa 2s -1.42105s linear infinite;
-  -ms-animation: kdcanoa 2s -1.42105s linear infinite;
+  left: 33%;
+  animation: kdcanoa 4s -78 / 72s linear infinite;
+  -webkit-animation: kdcanoa 4s -78 / 72s linear infinite;
+  -moz-animation: kdcanoa 4s -78 / 72s linear infinite;
+  -ms-animation: kdcanoa 4s -78 / 72s linear infinite;
 }
 
 .rain-37 {
-  left: 27%;
-  animation: kdcanoa 2s -1.05128s linear infinite;
-  -webkit-animation: kdcanoa 2s -1.05128s linear infinite;
-  -moz-animation: kdcanoa 2s -1.05128s linear infinite;
-  -ms-animation: kdcanoa 2s -1.05128s linear infinite;
+  left: 44%;
+  animation: kdcanoa 6s -3 / 91s linear infinite;
+  -webkit-animation: kdcanoa 6s -3 / 91s linear infinite;
+  -moz-animation: kdcanoa 6s -3 / 91s linear infinite;
+  -ms-animation: kdcanoa 6s -3 / 91s linear infinite;
 }
 
 .rain-38 {
-  left: 3%;
-  animation: kdcanoa 5s -0.48649s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.48649s linear infinite;
-  -moz-animation: kdcanoa 5s -0.48649s linear infinite;
-  -ms-animation: kdcanoa 5s -0.48649s linear infinite;
+  left: 78%;
+  animation: kdcanoa 3s -99 / 53s linear infinite;
+  -webkit-animation: kdcanoa 3s -99 / 53s linear infinite;
+  -moz-animation: kdcanoa 3s -99 / 53s linear infinite;
+  -ms-animation: kdcanoa 3s -99 / 53s linear infinite;
 }
 
 .rain-39 {
-  left: 74%;
-  animation: kdcanoa 5s -0.21348s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.21348s linear infinite;
-  -moz-animation: kdcanoa 5s -0.21348s linear infinite;
-  -ms-animation: kdcanoa 5s -0.21348s linear infinite;
+  left: 7%;
+  animation: kdcanoa 3s -84 / 14s linear infinite;
+  -webkit-animation: kdcanoa 3s -84 / 14s linear infinite;
+  -moz-animation: kdcanoa 3s -84 / 14s linear infinite;
+  -ms-animation: kdcanoa 3s -84 / 14s linear infinite;
 }
 
 .rain-40 {
-  left: 62%;
-  animation: kdcanoa 3s -0.33333s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.33333s linear infinite;
-  -moz-animation: kdcanoa 3s -0.33333s linear infinite;
-  -ms-animation: kdcanoa 3s -0.33333s linear infinite;
+  left: 88%;
+  animation: kdcanoa 6s -57 / 95s linear infinite;
+  -webkit-animation: kdcanoa 6s -57 / 95s linear infinite;
+  -moz-animation: kdcanoa 6s -57 / 95s linear infinite;
+  -ms-animation: kdcanoa 6s -57 / 95s linear infinite;
 }
 
 .rain-41 {
-  left: 30%;
-  animation: kdcanoa 4s -82s linear infinite;
-  -webkit-animation: kdcanoa 4s -82s linear infinite;
-  -moz-animation: kdcanoa 4s -82s linear infinite;
-  -ms-animation: kdcanoa 4s -82s linear infinite;
+  left: 69%;
+  animation: kdcanoa 4s -5 / 13s linear infinite;
+  -webkit-animation: kdcanoa 4s -5 / 13s linear infinite;
+  -moz-animation: kdcanoa 4s -5 / 13s linear infinite;
+  -ms-animation: kdcanoa 4s -5 / 13s linear infinite;
 }
 
 .rain-42 {
-  left: 39%;
-  animation: kdcanoa 6s -0.51852s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.51852s linear infinite;
-  -moz-animation: kdcanoa 6s -0.51852s linear infinite;
-  -ms-animation: kdcanoa 6s -0.51852s linear infinite;
+  left: 23%;
+  animation: kdcanoa 5s -2 / 79s linear infinite;
+  -webkit-animation: kdcanoa 5s -2 / 79s linear infinite;
+  -moz-animation: kdcanoa 5s -2 / 79s linear infinite;
+  -ms-animation: kdcanoa 5s -2 / 79s linear infinite;
 }
 
 .rain-43 {
-  left: 6%;
-  animation: kdcanoa 5s -1.31111s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.31111s linear infinite;
-  -moz-animation: kdcanoa 5s -1.31111s linear infinite;
-  -ms-animation: kdcanoa 5s -1.31111s linear infinite;
+  left: 75%;
+  animation: kdcanoa 6s -91 / 34s linear infinite;
+  -webkit-animation: kdcanoa 6s -91 / 34s linear infinite;
+  -moz-animation: kdcanoa 6s -91 / 34s linear infinite;
+  -ms-animation: kdcanoa 6s -91 / 34s linear infinite;
 }
 
 .rain-44 {
-  left: 88%;
-  animation: kdcanoa 2s -0.22581s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.22581s linear infinite;
-  -moz-animation: kdcanoa 2s -0.22581s linear infinite;
-  -ms-animation: kdcanoa 2s -0.22581s linear infinite;
+  left: 24%;
+  animation: kdcanoa 5s -87 / 37s linear infinite;
+  -webkit-animation: kdcanoa 5s -87 / 37s linear infinite;
+  -moz-animation: kdcanoa 5s -87 / 37s linear infinite;
+  -ms-animation: kdcanoa 5s -87 / 37s linear infinite;
 }
 
 .rain-45 {
-  left: 15%;
-  animation: kdcanoa 6s -0.52632s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.52632s linear infinite;
-  -moz-animation: kdcanoa 6s -0.52632s linear infinite;
-  -ms-animation: kdcanoa 6s -0.52632s linear infinite;
+  left: 2%;
+  animation: kdcanoa 2s -100 / 23s linear infinite;
+  -webkit-animation: kdcanoa 2s -100 / 23s linear infinite;
+  -moz-animation: kdcanoa 2s -100 / 23s linear infinite;
+  -ms-animation: kdcanoa 2s -100 / 23s linear infinite;
 }
 
 .rain-46 {
-  left: 65%;
-  animation: kdcanoa 2s -1.32558s linear infinite;
-  -webkit-animation: kdcanoa 2s -1.32558s linear infinite;
-  -moz-animation: kdcanoa 2s -1.32558s linear infinite;
-  -ms-animation: kdcanoa 2s -1.32558s linear infinite;
+  left: 33%;
+  animation: kdcanoa 3s -18 / 87s linear infinite;
+  -webkit-animation: kdcanoa 3s -18 / 87s linear infinite;
+  -moz-animation: kdcanoa 3s -18 / 87s linear infinite;
+  -ms-animation: kdcanoa 3s -18 / 87s linear infinite;
 }
 
 .rain-47 {
-  left: 48%;
-  animation: kdcanoa 3s -4s linear infinite;
-  -webkit-animation: kdcanoa 3s -4s linear infinite;
-  -moz-animation: kdcanoa 3s -4s linear infinite;
-  -ms-animation: kdcanoa 3s -4s linear infinite;
+  left: 68%;
+  animation: kdcanoa 2s -27 / 46s linear infinite;
+  -webkit-animation: kdcanoa 2s -27 / 46s linear infinite;
+  -moz-animation: kdcanoa 2s -27 / 46s linear infinite;
+  -ms-animation: kdcanoa 2s -27 / 46s linear infinite;
 }
 
 .rain-48 {
-  left: 9%;
-  animation: kdcanoa 3s -3.44828s linear infinite;
-  -webkit-animation: kdcanoa 3s -3.44828s linear infinite;
-  -moz-animation: kdcanoa 3s -3.44828s linear infinite;
-  -ms-animation: kdcanoa 3s -3.44828s linear infinite;
+  left: 1%;
+  animation: kdcanoa 3s -17 / 11s linear infinite;
+  -webkit-animation: kdcanoa 3s -17 / 11s linear infinite;
+  -moz-animation: kdcanoa 3s -17 / 11s linear infinite;
+  -ms-animation: kdcanoa 3s -17 / 11s linear infinite;
 }
 
 .rain-49 {
-  left: 56%;
-  animation: kdcanoa 6s -0.42857s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.42857s linear infinite;
-  -moz-animation: kdcanoa 6s -0.42857s linear infinite;
-  -ms-animation: kdcanoa 6s -0.42857s linear infinite;
+  left: 88%;
+  animation: kdcanoa 2s -83 / 62s linear infinite;
+  -webkit-animation: kdcanoa 2s -83 / 62s linear infinite;
+  -moz-animation: kdcanoa 2s -83 / 62s linear infinite;
+  -ms-animation: kdcanoa 2s -83 / 62s linear infinite;
 }
 
 .rain-50 {
-  left: 20%;
-  animation: kdcanoa 6s -1.45455s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.45455s linear infinite;
-  -moz-animation: kdcanoa 6s -1.45455s linear infinite;
-  -ms-animation: kdcanoa 6s -1.45455s linear infinite;
+  left: 15%;
+  animation: kdcanoa 2s -25 / 61s linear infinite;
+  -webkit-animation: kdcanoa 2s -25 / 61s linear infinite;
+  -moz-animation: kdcanoa 2s -25 / 61s linear infinite;
+  -ms-animation: kdcanoa 2s -25 / 61s linear infinite;
 }
 
 .rain-51 {
-  left: 29%;
-  animation: kdcanoa 3s -0.69697s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.69697s linear infinite;
-  -moz-animation: kdcanoa 3s -0.69697s linear infinite;
-  -ms-animation: kdcanoa 3s -0.69697s linear infinite;
+  left: 52%;
+  animation: kdcanoa 4s -90 / 1s linear infinite;
+  -webkit-animation: kdcanoa 4s -90 / 1s linear infinite;
+  -moz-animation: kdcanoa 4s -90 / 1s linear infinite;
+  -ms-animation: kdcanoa 4s -90 / 1s linear infinite;
 }
 
 .rain-52 {
-  left: 19%;
-  animation: kdcanoa 4s -0.36s linear infinite;
-  -webkit-animation: kdcanoa 4s -0.36s linear infinite;
-  -moz-animation: kdcanoa 4s -0.36s linear infinite;
-  -ms-animation: kdcanoa 4s -0.36s linear infinite;
+  left: 25%;
+  animation: kdcanoa 3s -58 / 40s linear infinite;
+  -webkit-animation: kdcanoa 3s -58 / 40s linear infinite;
+  -moz-animation: kdcanoa 3s -58 / 40s linear infinite;
+  -ms-animation: kdcanoa 3s -58 / 40s linear infinite;
 }
 
 .rain-53 {
-  left: 88%;
-  animation: kdcanoa 2s -0.22s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.22s linear infinite;
-  -moz-animation: kdcanoa 2s -0.22s linear infinite;
-  -ms-animation: kdcanoa 2s -0.22s linear infinite;
+  left: 31%;
+  animation: kdcanoa 5s -28 / 76s linear infinite;
+  -webkit-animation: kdcanoa 5s -28 / 76s linear infinite;
+  -moz-animation: kdcanoa 5s -28 / 76s linear infinite;
+  -ms-animation: kdcanoa 5s -28 / 76s linear infinite;
 }
 
 .rain-54 {
-  left: 67%;
-  animation: kdcanoa 3s -0.62667s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.62667s linear infinite;
-  -moz-animation: kdcanoa 3s -0.62667s linear infinite;
-  -ms-animation: kdcanoa 3s -0.62667s linear infinite;
+  left: 3%;
+  animation: kdcanoa 2s -1 / 18s linear infinite;
+  -webkit-animation: kdcanoa 2s -1 / 18s linear infinite;
+  -moz-animation: kdcanoa 2s -1 / 18s linear infinite;
+  -ms-animation: kdcanoa 2s -1 / 18s linear infinite;
 }
 
 .rain-55 {
-  left: 66%;
-  animation: kdcanoa 4s -1.10909s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.10909s linear infinite;
-  -moz-animation: kdcanoa 4s -1.10909s linear infinite;
-  -ms-animation: kdcanoa 4s -1.10909s linear infinite;
+  left: 19%;
+  animation: kdcanoa 3s -3 / 6s linear infinite;
+  -webkit-animation: kdcanoa 3s -3 / 6s linear infinite;
+  -moz-animation: kdcanoa 3s -3 / 6s linear infinite;
+  -ms-animation: kdcanoa 3s -3 / 6s linear infinite;
 }
 
 .rain-56 {
-  left: 82%;
-  animation: kdcanoa 6s -1.01064s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.01064s linear infinite;
-  -moz-animation: kdcanoa 6s -1.01064s linear infinite;
-  -ms-animation: kdcanoa 6s -1.01064s linear infinite;
+  left: 69%;
+  animation: kdcanoa 2s -45 / 7s linear infinite;
+  -webkit-animation: kdcanoa 2s -45 / 7s linear infinite;
+  -moz-animation: kdcanoa 2s -45 / 7s linear infinite;
+  -ms-animation: kdcanoa 2s -45 / 7s linear infinite;
 }
 
 .rain-57 {
-  left: 3%;
-  animation: kdcanoa 2s -0.25s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.25s linear infinite;
-  -moz-animation: kdcanoa 2s -0.25s linear infinite;
-  -ms-animation: kdcanoa 2s -0.25s linear infinite;
+  left: 58%;
+  animation: kdcanoa 6s -73 / 35s linear infinite;
+  -webkit-animation: kdcanoa 6s -73 / 35s linear infinite;
+  -moz-animation: kdcanoa 6s -73 / 35s linear infinite;
+  -ms-animation: kdcanoa 6s -73 / 35s linear infinite;
 }
 
 .rain-58 {
-  left: 43%;
-  animation: kdcanoa 6s -1.23944s linear infinite;
-  -webkit-animation: kdcanoa 6s -1.23944s linear infinite;
-  -moz-animation: kdcanoa 6s -1.23944s linear infinite;
-  -ms-animation: kdcanoa 6s -1.23944s linear infinite;
+  left: 39%;
+  animation: kdcanoa 2s -81 / 5s linear infinite;
+  -webkit-animation: kdcanoa 2s -81 / 5s linear infinite;
+  -moz-animation: kdcanoa 2s -81 / 5s linear infinite;
+  -ms-animation: kdcanoa 2s -81 / 5s linear infinite;
 }
 
 .rain-59 {
-  left: 79%;
-  animation: kdcanoa 6s -0.88889s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.88889s linear infinite;
-  -moz-animation: kdcanoa 6s -0.88889s linear infinite;
-  -ms-animation: kdcanoa 6s -0.88889s linear infinite;
+  left: 69%;
+  animation: kdcanoa 4s -54 / 63s linear infinite;
+  -webkit-animation: kdcanoa 4s -54 / 63s linear infinite;
+  -moz-animation: kdcanoa 4s -54 / 63s linear infinite;
+  -ms-animation: kdcanoa 4s -54 / 63s linear infinite;
 }
 
 .rain-60 {
-  left: 68%;
-  animation: kdcanoa 6s -3.66667s linear infinite;
-  -webkit-animation: kdcanoa 6s -3.66667s linear infinite;
-  -moz-animation: kdcanoa 6s -3.66667s linear infinite;
-  -ms-animation: kdcanoa 6s -3.66667s linear infinite;
+  left: 17%;
+  animation: kdcanoa 4s -7 / 8s linear infinite;
+  -webkit-animation: kdcanoa 4s -7 / 8s linear infinite;
+  -moz-animation: kdcanoa 4s -7 / 8s linear infinite;
+  -ms-animation: kdcanoa 4s -7 / 8s linear infinite;
 }
 
 .rain-61 {
-  left: 50%;
-  animation: kdcanoa 2s -1.13636s linear infinite;
-  -webkit-animation: kdcanoa 2s -1.13636s linear infinite;
-  -moz-animation: kdcanoa 2s -1.13636s linear infinite;
-  -ms-animation: kdcanoa 2s -1.13636s linear infinite;
+  left: 15%;
+  animation: kdcanoa 2s -5 / 82s linear infinite;
+  -webkit-animation: kdcanoa 2s -5 / 82s linear infinite;
+  -moz-animation: kdcanoa 2s -5 / 82s linear infinite;
+  -ms-animation: kdcanoa 2s -5 / 82s linear infinite;
 }
 
 .rain-62 {
-  left: 72%;
-  animation: kdcanoa 4s -1.17647s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.17647s linear infinite;
-  -moz-animation: kdcanoa 4s -1.17647s linear infinite;
-  -ms-animation: kdcanoa 4s -1.17647s linear infinite;
+  left: 24%;
+  animation: kdcanoa 2s -13 / 92s linear infinite;
+  -webkit-animation: kdcanoa 2s -13 / 92s linear infinite;
+  -moz-animation: kdcanoa 2s -13 / 92s linear infinite;
+  -ms-animation: kdcanoa 2s -13 / 92s linear infinite;
 }
 
 .rain-63 {
-  left: 31%;
-  animation: kdcanoa 2s -0.27397s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.27397s linear infinite;
-  -moz-animation: kdcanoa 2s -0.27397s linear infinite;
-  -ms-animation: kdcanoa 2s -0.27397s linear infinite;
+  left: 38%;
+  animation: kdcanoa 5s -87 / 19s linear infinite;
+  -webkit-animation: kdcanoa 5s -87 / 19s linear infinite;
+  -moz-animation: kdcanoa 5s -87 / 19s linear infinite;
+  -ms-animation: kdcanoa 5s -87 / 19s linear infinite;
 }
 
 .rain-64 {
-  left: 56%;
-  animation: kdcanoa 4s -1.575s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.575s linear infinite;
-  -moz-animation: kdcanoa 4s -1.575s linear infinite;
-  -ms-animation: kdcanoa 4s -1.575s linear infinite;
+  left: 27%;
+  animation: kdcanoa 3s -64 / 80s linear infinite;
+  -webkit-animation: kdcanoa 3s -64 / 80s linear infinite;
+  -moz-animation: kdcanoa 3s -64 / 80s linear infinite;
+  -ms-animation: kdcanoa 3s -64 / 80s linear infinite;
 }
 
 .rain-65 {
-  left: 39%;
-  animation: kdcanoa 4s -1.11688s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.11688s linear infinite;
-  -moz-animation: kdcanoa 4s -1.11688s linear infinite;
-  -ms-animation: kdcanoa 4s -1.11688s linear infinite;
+  left: 37%;
+  animation: kdcanoa 5s -55 / 23s linear infinite;
+  -webkit-animation: kdcanoa 5s -55 / 23s linear infinite;
+  -moz-animation: kdcanoa 5s -55 / 23s linear infinite;
+  -ms-animation: kdcanoa 5s -55 / 23s linear infinite;
 }
 
 .rain-66 {
-  left: 45%;
-  animation: kdcanoa 2s -2.2s linear infinite;
-  -webkit-animation: kdcanoa 2s -2.2s linear infinite;
-  -moz-animation: kdcanoa 2s -2.2s linear infinite;
-  -ms-animation: kdcanoa 2s -2.2s linear infinite;
+  left: 88%;
+  animation: kdcanoa 5s -47 / 68s linear infinite;
+  -webkit-animation: kdcanoa 5s -47 / 68s linear infinite;
+  -moz-animation: kdcanoa 5s -47 / 68s linear infinite;
+  -ms-animation: kdcanoa 5s -47 / 68s linear infinite;
 }
 
 .rain-67 {
-  left: 90%;
-  animation: kdcanoa 4s -32s linear infinite;
-  -webkit-animation: kdcanoa 4s -32s linear infinite;
-  -moz-animation: kdcanoa 4s -32s linear infinite;
-  -ms-animation: kdcanoa 4s -32s linear infinite;
+  left: 41%;
+  animation: kdcanoa 5s -48 / 23s linear infinite;
+  -webkit-animation: kdcanoa 5s -48 / 23s linear infinite;
+  -moz-animation: kdcanoa 5s -48 / 23s linear infinite;
+  -ms-animation: kdcanoa 5s -48 / 23s linear infinite;
 }
 
 .rain-68 {
-  left: 86%;
-  animation: kdcanoa 3s -0.42308s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.42308s linear infinite;
-  -moz-animation: kdcanoa 3s -0.42308s linear infinite;
-  -ms-animation: kdcanoa 3s -0.42308s linear infinite;
+  left: 2%;
+  animation: kdcanoa 3s -61 / 78s linear infinite;
+  -webkit-animation: kdcanoa 3s -61 / 78s linear infinite;
+  -moz-animation: kdcanoa 3s -61 / 78s linear infinite;
+  -ms-animation: kdcanoa 3s -61 / 78s linear infinite;
 }
 
 .rain-69 {
-  left: 42%;
-  animation: kdcanoa 3s -0.125s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.125s linear infinite;
-  -moz-animation: kdcanoa 3s -0.125s linear infinite;
-  -ms-animation: kdcanoa 3s -0.125s linear infinite;
+  left: 67%;
+  animation: kdcanoa 4s -43 / 15s linear infinite;
+  -webkit-animation: kdcanoa 4s -43 / 15s linear infinite;
+  -moz-animation: kdcanoa 4s -43 / 15s linear infinite;
+  -ms-animation: kdcanoa 4s -43 / 15s linear infinite;
 }
 
 .rain-70 {
-  left: 63%;
-  animation: kdcanoa 3s -2s linear infinite;
-  -webkit-animation: kdcanoa 3s -2s linear infinite;
-  -moz-animation: kdcanoa 3s -2s linear infinite;
-  -ms-animation: kdcanoa 3s -2s linear infinite;
+  left: 25%;
+  animation: kdcanoa 2s -59 / 76s linear infinite;
+  -webkit-animation: kdcanoa 2s -59 / 76s linear infinite;
+  -moz-animation: kdcanoa 2s -59 / 76s linear infinite;
+  -ms-animation: kdcanoa 2s -59 / 76s linear infinite;
 }
 
 .rain-71 {
-  left: 50%;
-  animation: kdcanoa 3s -0.7s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.7s linear infinite;
-  -moz-animation: kdcanoa 3s -0.7s linear infinite;
-  -ms-animation: kdcanoa 3s -0.7s linear infinite;
+  left: 55%;
+  animation: kdcanoa 3s -47 / 70s linear infinite;
+  -webkit-animation: kdcanoa 3s -47 / 70s linear infinite;
+  -moz-animation: kdcanoa 3s -47 / 70s linear infinite;
+  -ms-animation: kdcanoa 3s -47 / 70s linear infinite;
 }
 
 .rain-72 {
-  left: 6%;
-  animation: kdcanoa 5s -0.0102s linear infinite;
-  -webkit-animation: kdcanoa 5s -0.0102s linear infinite;
-  -moz-animation: kdcanoa 5s -0.0102s linear infinite;
-  -ms-animation: kdcanoa 5s -0.0102s linear infinite;
+  left: 76%;
+  animation: kdcanoa 4s -53 / 73s linear infinite;
+  -webkit-animation: kdcanoa 4s -53 / 73s linear infinite;
+  -moz-animation: kdcanoa 4s -53 / 73s linear infinite;
+  -ms-animation: kdcanoa 4s -53 / 73s linear infinite;
 }
 
 .rain-73 {
-  left: 81%;
-  animation: kdcanoa 3s -1.01515s linear infinite;
-  -webkit-animation: kdcanoa 3s -1.01515s linear infinite;
-  -moz-animation: kdcanoa 3s -1.01515s linear infinite;
-  -ms-animation: kdcanoa 3s -1.01515s linear infinite;
+  left: 7%;
+  animation: kdcanoa 3s -13 / 99s linear infinite;
+  -webkit-animation: kdcanoa 3s -13 / 99s linear infinite;
+  -moz-animation: kdcanoa 3s -13 / 99s linear infinite;
+  -ms-animation: kdcanoa 3s -13 / 99s linear infinite;
 }
 
 .rain-74 {
-  left: 59%;
-  animation: kdcanoa 6s -4.35294s linear infinite;
-  -webkit-animation: kdcanoa 6s -4.35294s linear infinite;
-  -moz-animation: kdcanoa 6s -4.35294s linear infinite;
-  -ms-animation: kdcanoa 6s -4.35294s linear infinite;
+  left: 27%;
+  animation: kdcanoa 6s -59 / 21s linear infinite;
+  -webkit-animation: kdcanoa 6s -59 / 21s linear infinite;
+  -moz-animation: kdcanoa 6s -59 / 21s linear infinite;
+  -ms-animation: kdcanoa 6s -59 / 21s linear infinite;
 }
 
 .rain-75 {
-  left: 76%;
-  animation: kdcanoa 2s -0.4058s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.4058s linear infinite;
-  -moz-animation: kdcanoa 2s -0.4058s linear infinite;
-  -ms-animation: kdcanoa 2s -0.4058s linear infinite;
+  left: 5%;
+  animation: kdcanoa 2s -55 / 55s linear infinite;
+  -webkit-animation: kdcanoa 2s -55 / 55s linear infinite;
+  -moz-animation: kdcanoa 2s -55 / 55s linear infinite;
+  -ms-animation: kdcanoa 2s -55 / 55s linear infinite;
 }
 
 .rain-76 {
-  left: 87%;
-  animation: kdcanoa 4s -6.85714s linear infinite;
-  -webkit-animation: kdcanoa 4s -6.85714s linear infinite;
-  -moz-animation: kdcanoa 4s -6.85714s linear infinite;
-  -ms-animation: kdcanoa 4s -6.85714s linear infinite;
+  left: 60%;
+  animation: kdcanoa 4s -60 / 82s linear infinite;
+  -webkit-animation: kdcanoa 4s -60 / 82s linear infinite;
+  -moz-animation: kdcanoa 4s -60 / 82s linear infinite;
+  -ms-animation: kdcanoa 4s -60 / 82s linear infinite;
 }
 
 .rain-77 {
-  left: 53%;
-  animation: kdcanoa 4s -6.7s linear infinite;
-  -webkit-animation: kdcanoa 4s -6.7s linear infinite;
-  -moz-animation: kdcanoa 4s -6.7s linear infinite;
-  -ms-animation: kdcanoa 4s -6.7s linear infinite;
+  left: 47%;
+  animation: kdcanoa 2s -56 / 47s linear infinite;
+  -webkit-animation: kdcanoa 2s -56 / 47s linear infinite;
+  -moz-animation: kdcanoa 2s -56 / 47s linear infinite;
+  -ms-animation: kdcanoa 2s -56 / 47s linear infinite;
 }
 
 .rain-78 {
-  left: 36%;
-  animation: kdcanoa 2s -2.02083s linear infinite;
-  -webkit-animation: kdcanoa 2s -2.02083s linear infinite;
-  -moz-animation: kdcanoa 2s -2.02083s linear infinite;
-  -ms-animation: kdcanoa 2s -2.02083s linear infinite;
+  left: 87%;
+  animation: kdcanoa 6s -83 / 88s linear infinite;
+  -webkit-animation: kdcanoa 6s -83 / 88s linear infinite;
+  -moz-animation: kdcanoa 6s -83 / 88s linear infinite;
+  -ms-animation: kdcanoa 6s -83 / 88s linear infinite;
 }
 
 .rain-79 {
-  left: 44%;
-  animation: kdcanoa 4s -0.74359s linear infinite;
-  -webkit-animation: kdcanoa 4s -0.74359s linear infinite;
-  -moz-animation: kdcanoa 4s -0.74359s linear infinite;
-  -ms-animation: kdcanoa 4s -0.74359s linear infinite;
+  left: 79%;
+  animation: kdcanoa 6s -98 / 75s linear infinite;
+  -webkit-animation: kdcanoa 6s -98 / 75s linear infinite;
+  -moz-animation: kdcanoa 6s -98 / 75s linear infinite;
+  -ms-animation: kdcanoa 6s -98 / 75s linear infinite;
 }
 
 .rain-80 {
-  left: 49%;
-  animation: kdcanoa 3s -0.39062s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.39062s linear infinite;
-  -moz-animation: kdcanoa 3s -0.39062s linear infinite;
-  -ms-animation: kdcanoa 3s -0.39062s linear infinite;
+  left: 58%;
+  animation: kdcanoa 6s -84 / 30s linear infinite;
+  -webkit-animation: kdcanoa 6s -84 / 30s linear infinite;
+  -moz-animation: kdcanoa 6s -84 / 30s linear infinite;
+  -ms-animation: kdcanoa 6s -84 / 30s linear infinite;
 }
 
 .rain-81 {
-  left: 37%;
-  animation: kdcanoa 4s -1.54545s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.54545s linear infinite;
-  -moz-animation: kdcanoa 4s -1.54545s linear infinite;
-  -ms-animation: kdcanoa 4s -1.54545s linear infinite;
+  left: 55%;
+  animation: kdcanoa 2s -34 / 41s linear infinite;
+  -webkit-animation: kdcanoa 2s -34 / 41s linear infinite;
+  -moz-animation: kdcanoa 2s -34 / 41s linear infinite;
+  -ms-animation: kdcanoa 2s -34 / 41s linear infinite;
 }
 
 .rain-82 {
-  left: 81%;
-  animation: kdcanoa 5s -1.10714s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.10714s linear infinite;
-  -moz-animation: kdcanoa 5s -1.10714s linear infinite;
-  -ms-animation: kdcanoa 5s -1.10714s linear infinite;
+  left: 53%;
+  animation: kdcanoa 5s -78 / 18s linear infinite;
+  -webkit-animation: kdcanoa 5s -78 / 18s linear infinite;
+  -moz-animation: kdcanoa 5s -78 / 18s linear infinite;
+  -ms-animation: kdcanoa 5s -78 / 18s linear infinite;
 }
 
 .rain-83 {
-  left: 82%;
-  animation: kdcanoa 4s -1.22581s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.22581s linear infinite;
-  -moz-animation: kdcanoa 4s -1.22581s linear infinite;
-  -ms-animation: kdcanoa 4s -1.22581s linear infinite;
+  left: 31%;
+  animation: kdcanoa 2s -90 / 49s linear infinite;
+  -webkit-animation: kdcanoa 2s -90 / 49s linear infinite;
+  -moz-animation: kdcanoa 2s -90 / 49s linear infinite;
+  -ms-animation: kdcanoa 2s -90 / 49s linear infinite;
 }
 
 .rain-84 {
-  left: 83%;
-  animation: kdcanoa 4s -1.35714s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.35714s linear infinite;
-  -moz-animation: kdcanoa 4s -1.35714s linear infinite;
-  -ms-animation: kdcanoa 4s -1.35714s linear infinite;
+  left: 70%;
+  animation: kdcanoa 3s -88 / 93s linear infinite;
+  -webkit-animation: kdcanoa 3s -88 / 93s linear infinite;
+  -moz-animation: kdcanoa 3s -88 / 93s linear infinite;
+  -ms-animation: kdcanoa 3s -88 / 93s linear infinite;
 }
 
 .rain-85 {
-  left: 26%;
-  animation: kdcanoa 4s -8.57143s linear infinite;
-  -webkit-animation: kdcanoa 4s -8.57143s linear infinite;
-  -moz-animation: kdcanoa 4s -8.57143s linear infinite;
-  -ms-animation: kdcanoa 4s -8.57143s linear infinite;
+  left: 88%;
+  animation: kdcanoa 2s -68 / 56s linear infinite;
+  -webkit-animation: kdcanoa 2s -68 / 56s linear infinite;
+  -moz-animation: kdcanoa 2s -68 / 56s linear infinite;
+  -ms-animation: kdcanoa 2s -68 / 56s linear infinite;
 }
 
 .rain-86 {
-  left: 88%;
-  animation: kdcanoa 2s -1.11111s linear infinite;
-  -webkit-animation: kdcanoa 2s -1.11111s linear infinite;
-  -moz-animation: kdcanoa 2s -1.11111s linear infinite;
-  -ms-animation: kdcanoa 2s -1.11111s linear infinite;
+  left: 81%;
+  animation: kdcanoa 2s -72 / 69s linear infinite;
+  -webkit-animation: kdcanoa 2s -72 / 69s linear infinite;
+  -moz-animation: kdcanoa 2s -72 / 69s linear infinite;
+  -ms-animation: kdcanoa 2s -72 / 69s linear infinite;
 }
 
 .rain-87 {
-  left: 67%;
-  animation: kdcanoa 5s -1.2s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.2s linear infinite;
-  -moz-animation: kdcanoa 5s -1.2s linear infinite;
-  -ms-animation: kdcanoa 5s -1.2s linear infinite;
+  left: 76%;
+  animation: kdcanoa 3s -6 / 16s linear infinite;
+  -webkit-animation: kdcanoa 3s -6 / 16s linear infinite;
+  -moz-animation: kdcanoa 3s -6 / 16s linear infinite;
+  -ms-animation: kdcanoa 3s -6 / 16s linear infinite;
 }
 
 .rain-88 {
-  left: 21%;
-  animation: kdcanoa 6s -0.33333s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.33333s linear infinite;
-  -moz-animation: kdcanoa 6s -0.33333s linear infinite;
-  -ms-animation: kdcanoa 6s -0.33333s linear infinite;
+  left: 85%;
+  animation: kdcanoa 5s -74 / 45s linear infinite;
+  -webkit-animation: kdcanoa 5s -74 / 45s linear infinite;
+  -moz-animation: kdcanoa 5s -74 / 45s linear infinite;
+  -ms-animation: kdcanoa 5s -74 / 45s linear infinite;
 }
 
 .rain-89 {
-  left: 29%;
-  animation: kdcanoa 3s -2.92308s linear infinite;
-  -webkit-animation: kdcanoa 3s -2.92308s linear infinite;
-  -moz-animation: kdcanoa 3s -2.92308s linear infinite;
-  -ms-animation: kdcanoa 3s -2.92308s linear infinite;
+  left: 22%;
+  animation: kdcanoa 2s -45 / 31s linear infinite;
+  -webkit-animation: kdcanoa 2s -45 / 31s linear infinite;
+  -moz-animation: kdcanoa 2s -45 / 31s linear infinite;
+  -ms-animation: kdcanoa 2s -45 / 31s linear infinite;
 }
 
 .rain-90 {
-  left: 58%;
-  animation: kdcanoa 5s -7.6s linear infinite;
-  -webkit-animation: kdcanoa 5s -7.6s linear infinite;
-  -moz-animation: kdcanoa 5s -7.6s linear infinite;
-  -ms-animation: kdcanoa 5s -7.6s linear infinite;
+  left: 54%;
+  animation: kdcanoa 2s -7 / 42s linear infinite;
+  -webkit-animation: kdcanoa 2s -7 / 42s linear infinite;
+  -moz-animation: kdcanoa 2s -7 / 42s linear infinite;
+  -ms-animation: kdcanoa 2s -7 / 42s linear infinite;
 }
 
 .rain-91 {
-  left: 74%;
-  animation: kdcanoa 2s -38.5s linear infinite;
-  -webkit-animation: kdcanoa 2s -38.5s linear infinite;
-  -moz-animation: kdcanoa 2s -38.5s linear infinite;
-  -ms-animation: kdcanoa 2s -38.5s linear infinite;
+  left: 68%;
+  animation: kdcanoa 4s -43 / 56s linear infinite;
+  -webkit-animation: kdcanoa 4s -43 / 56s linear infinite;
+  -moz-animation: kdcanoa 4s -43 / 56s linear infinite;
+  -ms-animation: kdcanoa 4s -43 / 56s linear infinite;
 }
 
 .rain-92 {
-  left: 73%;
-  animation: kdcanoa 5s -1.28125s linear infinite;
-  -webkit-animation: kdcanoa 5s -1.28125s linear infinite;
-  -moz-animation: kdcanoa 5s -1.28125s linear infinite;
-  -ms-animation: kdcanoa 5s -1.28125s linear infinite;
+  left: 27%;
+  animation: kdcanoa 5s -72 / 73s linear infinite;
+  -webkit-animation: kdcanoa 5s -72 / 73s linear infinite;
+  -moz-animation: kdcanoa 5s -72 / 73s linear infinite;
+  -ms-animation: kdcanoa 5s -72 / 73s linear infinite;
 }
 
 .rain-93 {
-  left: 4%;
-  animation: kdcanoa 2s -0.59091s linear infinite;
-  -webkit-animation: kdcanoa 2s -0.59091s linear infinite;
-  -moz-animation: kdcanoa 2s -0.59091s linear infinite;
-  -ms-animation: kdcanoa 2s -0.59091s linear infinite;
+  left: 89%;
+  animation: kdcanoa 3s -50 / 47s linear infinite;
+  -webkit-animation: kdcanoa 3s -50 / 47s linear infinite;
+  -moz-animation: kdcanoa 3s -50 / 47s linear infinite;
+  -ms-animation: kdcanoa 3s -50 / 47s linear infinite;
 }
 
 .rain-94 {
-  left: 15%;
-  animation: kdcanoa 6s -0.66667s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.66667s linear infinite;
-  -moz-animation: kdcanoa 6s -0.66667s linear infinite;
-  -ms-animation: kdcanoa 6s -0.66667s linear infinite;
+  left: 55%;
+  animation: kdcanoa 2s -23 / 74s linear infinite;
+  -webkit-animation: kdcanoa 2s -23 / 74s linear infinite;
+  -moz-animation: kdcanoa 2s -23 / 74s linear infinite;
+  -ms-animation: kdcanoa 2s -23 / 74s linear infinite;
 }
 
 .rain-95 {
-  left: 85%;
-  animation: kdcanoa 3s -0.51316s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.51316s linear infinite;
-  -moz-animation: kdcanoa 3s -0.51316s linear infinite;
-  -ms-animation: kdcanoa 3s -0.51316s linear infinite;
+  left: 52%;
+  animation: kdcanoa 4s -90 / 32s linear infinite;
+  -webkit-animation: kdcanoa 4s -90 / 32s linear infinite;
+  -moz-animation: kdcanoa 4s -90 / 32s linear infinite;
+  -ms-animation: kdcanoa 4s -90 / 32s linear infinite;
 }
 
 .rain-96 {
-  left: 74%;
-  animation: kdcanoa 6s -0.01923s linear infinite;
-  -webkit-animation: kdcanoa 6s -0.01923s linear infinite;
-  -moz-animation: kdcanoa 6s -0.01923s linear infinite;
-  -ms-animation: kdcanoa 6s -0.01923s linear infinite;
+  left: 58%;
+  animation: kdcanoa 6s -26 / 95s linear infinite;
+  -webkit-animation: kdcanoa 6s -26 / 95s linear infinite;
+  -moz-animation: kdcanoa 6s -26 / 95s linear infinite;
+  -ms-animation: kdcanoa 6s -26 / 95s linear infinite;
 }
 
 .rain-97 {
-  left: 64%;
-  animation: kdcanoa 4s -1.15789s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.15789s linear infinite;
-  -moz-animation: kdcanoa 4s -1.15789s linear infinite;
-  -ms-animation: kdcanoa 4s -1.15789s linear infinite;
+  left: 43%;
+  animation: kdcanoa 3s -81 / 51s linear infinite;
+  -webkit-animation: kdcanoa 3s -81 / 51s linear infinite;
+  -moz-animation: kdcanoa 3s -81 / 51s linear infinite;
+  -ms-animation: kdcanoa 3s -81 / 51s linear infinite;
 }
 
 .rain-98 {
-  left: 37%;
-  animation: kdcanoa 4s -1.58824s linear infinite;
-  -webkit-animation: kdcanoa 4s -1.58824s linear infinite;
-  -moz-animation: kdcanoa 4s -1.58824s linear infinite;
-  -ms-animation: kdcanoa 4s -1.58824s linear infinite;
+  left: 66%;
+  animation: kdcanoa 3s -4 / 31s linear infinite;
+  -webkit-animation: kdcanoa 3s -4 / 31s linear infinite;
+  -moz-animation: kdcanoa 3s -4 / 31s linear infinite;
+  -ms-animation: kdcanoa 3s -4 / 31s linear infinite;
 }
 
 .rain-99 {
-  left: 86%;
-  animation: kdcanoa 3s -0.80682s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.80682s linear infinite;
-  -moz-animation: kdcanoa 3s -0.80682s linear infinite;
-  -ms-animation: kdcanoa 3s -0.80682s linear infinite;
+  left: 47%;
+  animation: kdcanoa 6s -32 / 20s linear infinite;
+  -webkit-animation: kdcanoa 6s -32 / 20s linear infinite;
+  -moz-animation: kdcanoa 6s -32 / 20s linear infinite;
+  -ms-animation: kdcanoa 6s -32 / 20s linear infinite;
 }
 
 .rain-100 {
-  left: 7%;
-  animation: kdcanoa 3s -0.1129s linear infinite;
-  -webkit-animation: kdcanoa 3s -0.1129s linear infinite;
-  -moz-animation: kdcanoa 3s -0.1129s linear infinite;
-  -ms-animation: kdcanoa 3s -0.1129s linear infinite;
+  left: 48%;
+  animation: kdcanoa 4s -20 / 3s linear infinite;
+  -webkit-animation: kdcanoa 4s -20 / 3s linear infinite;
+  -moz-animation: kdcanoa 4s -20 / 3s linear infinite;
+  -ms-animation: kdcanoa 4s -20 / 3s linear infinite;
 }
 
 @keyframes kdcanoa {
@@ -1481,7 +1430,6 @@ a:hover {
     top: 110vh;
   }
 }
-
 @-webkit-keyframes kdcanoa {
   from {
     top: -10vh;
@@ -1490,7 +1438,6 @@ a:hover {
     top: 110vh;
   }
 }
-
 .stars {
   background-color: #f9f9f9;
   border-radius: 5px;
@@ -1498,229 +1445,31 @@ a:hover {
 }
 
 .s1 {
-  height: 1px;
+  height: 2px;
   left: 81%;
-  top: 59%;
-  width: 1px;
-  animation: shiningStar 19s -6s infinite;
-  -webkit-animation: shiningStar 19s -6s infinite;
-  -moz-animation: shiningStar 19s -6s infinite;
-  -ms-animation: shiningStar 19s -6s infinite;
+  top: 95%;
+  width: 2px;
+  animation: shiningStar 15s -3s infinite;
+  -webkit-animation: shiningStar 15s -3s infinite;
+  -moz-animation: shiningStar 15s -3s infinite;
+  -ms-animation: shiningStar 15s -3s infinite;
 }
 
 .s2 {
-  height: 1px;
-  left: 98%;
-  top: 60%;
-  width: 1px;
-  animation: shiningStar 14s -19s infinite;
-  -webkit-animation: shiningStar 14s -19s infinite;
-  -moz-animation: shiningStar 14s -19s infinite;
-  -ms-animation: shiningStar 14s -19s infinite;
+  height: 2px;
+  left: 55%;
+  top: 35%;
+  width: 2px;
+  animation: shiningStar 18s -21s infinite;
+  -webkit-animation: shiningStar 18s -21s infinite;
+  -moz-animation: shiningStar 18s -21s infinite;
+  -ms-animation: shiningStar 18s -21s infinite;
 }
 
 .s3 {
-  height: 2px;
-  left: 92%;
-  top: 1%;
-  width: 2px;
-  animation: shiningStar 13s -14s infinite;
-  -webkit-animation: shiningStar 13s -14s infinite;
-  -moz-animation: shiningStar 13s -14s infinite;
-  -ms-animation: shiningStar 13s -14s infinite;
-}
-
-.s4 {
-  height: 2px;
-  left: 71%;
-  top: 88%;
-  width: 2px;
-  animation: shiningStar 12s -4s infinite;
-  -webkit-animation: shiningStar 12s -4s infinite;
-  -moz-animation: shiningStar 12s -4s infinite;
-  -ms-animation: shiningStar 12s -4s infinite;
-}
-
-.s5 {
   height: 1px;
-  left: 36%;
-  top: 26%;
-  width: 1px;
-  animation: shiningStar 22s -23s infinite;
-  -webkit-animation: shiningStar 22s -23s infinite;
-  -moz-animation: shiningStar 22s -23s infinite;
-  -ms-animation: shiningStar 22s -23s infinite;
-}
-
-.s6 {
-  height: 2px;
-  left: 49%;
-  top: 94%;
-  width: 2px;
-  animation: shiningStar 18s -15s infinite;
-  -webkit-animation: shiningStar 18s -15s infinite;
-  -moz-animation: shiningStar 18s -15s infinite;
-  -ms-animation: shiningStar 18s -15s infinite;
-}
-
-.s7 {
-  height: 2px;
-  left: 99%;
-  top: 29%;
-  width: 2px;
-  animation: shiningStar 15s -5s infinite;
-  -webkit-animation: shiningStar 15s -5s infinite;
-  -moz-animation: shiningStar 15s -5s infinite;
-  -ms-animation: shiningStar 15s -5s infinite;
-}
-
-.s8 {
-  height: 2px;
-  left: 28%;
-  top: 54%;
-  width: 2px;
-  animation: shiningStar 25s -7s infinite;
-  -webkit-animation: shiningStar 25s -7s infinite;
-  -moz-animation: shiningStar 25s -7s infinite;
-  -ms-animation: shiningStar 25s -7s infinite;
-}
-
-.s9 {
-  height: 2px;
   left: 42%;
-  top: 72%;
-  width: 2px;
-  animation: shiningStar 15s -12s infinite;
-  -webkit-animation: shiningStar 15s -12s infinite;
-  -moz-animation: shiningStar 15s -12s infinite;
-  -ms-animation: shiningStar 15s -12s infinite;
-}
-
-.s10 {
-  height: 1px;
-  left: 72%;
-  top: 31%;
-  width: 1px;
-  animation: shiningStar 13s -23s infinite;
-  -webkit-animation: shiningStar 13s -23s infinite;
-  -moz-animation: shiningStar 13s -23s infinite;
-  -ms-animation: shiningStar 13s -23s infinite;
-}
-
-.s11 {
-  height: 2px;
-  left: 41%;
-  top: 43%;
-  width: 2px;
-  animation: shiningStar 18s -24s infinite;
-  -webkit-animation: shiningStar 18s -24s infinite;
-  -moz-animation: shiningStar 18s -24s infinite;
-  -ms-animation: shiningStar 18s -24s infinite;
-}
-
-.s12 {
-  height: 1px;
-  left: 19%;
-  top: 85%;
-  width: 1px;
-  animation: shiningStar 17s -21s infinite;
-  -webkit-animation: shiningStar 17s -21s infinite;
-  -moz-animation: shiningStar 17s -21s infinite;
-  -ms-animation: shiningStar 17s -21s infinite;
-}
-
-.s13 {
-  height: 2px;
-  left: 33%;
-  top: 11%;
-  width: 2px;
-  animation: shiningStar 18s -19s infinite;
-  -webkit-animation: shiningStar 18s -19s infinite;
-  -moz-animation: shiningStar 18s -19s infinite;
-  -ms-animation: shiningStar 18s -19s infinite;
-}
-
-.s14 {
-  height: 1px;
-  left: 63%;
-  top: 62%;
-  width: 1px;
-  animation: shiningStar 15s -19s infinite;
-  -webkit-animation: shiningStar 15s -19s infinite;
-  -moz-animation: shiningStar 15s -19s infinite;
-  -ms-animation: shiningStar 15s -19s infinite;
-}
-
-.s15 {
-  height: 1px;
-  left: 72%;
-  top: 51%;
-  width: 1px;
-  animation: shiningStar 13s -24s infinite;
-  -webkit-animation: shiningStar 13s -24s infinite;
-  -moz-animation: shiningStar 13s -24s infinite;
-  -ms-animation: shiningStar 13s -24s infinite;
-}
-
-.s16 {
-  height: 2px;
-  left: 92%;
-  top: 81%;
-  width: 2px;
-  animation: shiningStar 24s -7s infinite;
-  -webkit-animation: shiningStar 24s -7s infinite;
-  -moz-animation: shiningStar 24s -7s infinite;
-  -ms-animation: shiningStar 24s -7s infinite;
-}
-
-.s17 {
-  height: 1px;
-  left: 83%;
-  top: 61%;
-  width: 1px;
-  animation: shiningStar 17s -13s infinite;
-  -webkit-animation: shiningStar 17s -13s infinite;
-  -moz-animation: shiningStar 17s -13s infinite;
-  -ms-animation: shiningStar 17s -13s infinite;
-}
-
-.s18 {
-  height: 2px;
-  left: 16%;
-  top: 37%;
-  width: 2px;
-  animation: shiningStar 14s -7s infinite;
-  -webkit-animation: shiningStar 14s -7s infinite;
-  -moz-animation: shiningStar 14s -7s infinite;
-  -ms-animation: shiningStar 14s -7s infinite;
-}
-
-.s19 {
-  height: 2px;
-  left: 57%;
-  top: 47%;
-  width: 2px;
-  animation: shiningStar 22s -19s infinite;
-  -webkit-animation: shiningStar 22s -19s infinite;
-  -moz-animation: shiningStar 22s -19s infinite;
-  -ms-animation: shiningStar 22s -19s infinite;
-}
-
-.s20 {
-  height: 2px;
-  left: 23%;
-  top: 23%;
-  width: 2px;
-  animation: shiningStar 23s -18s infinite;
-  -webkit-animation: shiningStar 23s -18s infinite;
-  -moz-animation: shiningStar 23s -18s infinite;
-  -ms-animation: shiningStar 23s -18s infinite;
-}
-
-.s21 {
-  height: 1px;
-  left: 37%;
-  top: 54%;
+  top: 80%;
   width: 1px;
   animation: shiningStar 17s -10s infinite;
   -webkit-animation: shiningStar 17s -10s infinite;
@@ -1728,560 +1477,21 @@ a:hover {
   -ms-animation: shiningStar 17s -10s infinite;
 }
 
-.s22 {
-  height: 2px;
-  left: 84%;
-  top: 6%;
-  width: 2px;
-  animation: shiningStar 19s -17s infinite;
-  -webkit-animation: shiningStar 19s -17s infinite;
-  -moz-animation: shiningStar 19s -17s infinite;
-  -ms-animation: shiningStar 19s -17s infinite;
-}
-
-.s23 {
-  height: 2px;
-  left: 2%;
-  top: 31%;
-  width: 2px;
-  animation: shiningStar 20s -23s infinite;
-  -webkit-animation: shiningStar 20s -23s infinite;
-  -moz-animation: shiningStar 20s -23s infinite;
-  -ms-animation: shiningStar 20s -23s infinite;
-}
-
-.s24 {
-  height: 2px;
-  left: 97%;
-  top: 30%;
-  width: 2px;
-  animation: shiningStar 17s -22s infinite;
-  -webkit-animation: shiningStar 17s -22s infinite;
-  -moz-animation: shiningStar 17s -22s infinite;
-  -ms-animation: shiningStar 17s -22s infinite;
-}
-
-.s25 {
-  height: 2px;
-  left: 89%;
-  top: 95%;
-  width: 2px;
-  animation: shiningStar 21s -7s infinite;
-  -webkit-animation: shiningStar 21s -7s infinite;
-  -moz-animation: shiningStar 21s -7s infinite;
-  -ms-animation: shiningStar 21s -7s infinite;
-}
-
-.s26 {
+.s4 {
   height: 1px;
-  left: 61%;
-  top: 70%;
+  left: 17%;
+  top: 33%;
   width: 1px;
-  animation: shiningStar 12s -7s infinite;
-  -webkit-animation: shiningStar 12s -7s infinite;
-  -moz-animation: shiningStar 12s -7s infinite;
-  -ms-animation: shiningStar 12s -7s infinite;
+  animation: shiningStar 25s -15s infinite;
+  -webkit-animation: shiningStar 25s -15s infinite;
+  -moz-animation: shiningStar 25s -15s infinite;
+  -ms-animation: shiningStar 25s -15s infinite;
 }
 
-.s27 {
-  height: 1px;
-  left: 74%;
-  top: 97%;
-  width: 1px;
-  animation: shiningStar 22s -21s infinite;
-  -webkit-animation: shiningStar 22s -21s infinite;
-  -moz-animation: shiningStar 22s -21s infinite;
-  -ms-animation: shiningStar 22s -21s infinite;
-}
-
-.s28 {
-  height: 1px;
-  left: 90%;
-  top: 58%;
-  width: 1px;
-  animation: shiningStar 11s -16s infinite;
-  -webkit-animation: shiningStar 11s -16s infinite;
-  -moz-animation: shiningStar 11s -16s infinite;
-  -ms-animation: shiningStar 11s -16s infinite;
-}
-
-.s29 {
-  height: 1px;
-  left: 28%;
-  top: 36%;
-  width: 1px;
-  animation: shiningStar 12s -22s infinite;
-  -webkit-animation: shiningStar 12s -22s infinite;
-  -moz-animation: shiningStar 12s -22s infinite;
-  -ms-animation: shiningStar 12s -22s infinite;
-}
-
-.s30 {
+.s5 {
   height: 2px;
-  left: 52%;
-  top: 16%;
-  width: 2px;
-  animation: shiningStar 12s -14s infinite;
-  -webkit-animation: shiningStar 12s -14s infinite;
-  -moz-animation: shiningStar 12s -14s infinite;
-  -ms-animation: shiningStar 12s -14s infinite;
-}
-
-.s31 {
-  height: 1px;
-  left: 38%;
-  top: 48%;
-  width: 1px;
-  animation: shiningStar 16s -12s infinite;
-  -webkit-animation: shiningStar 16s -12s infinite;
-  -moz-animation: shiningStar 16s -12s infinite;
-  -ms-animation: shiningStar 16s -12s infinite;
-}
-
-.s32 {
-  height: 2px;
-  left: 69%;
-  top: 8%;
-  width: 2px;
-  animation: shiningStar 24s -4s infinite;
-  -webkit-animation: shiningStar 24s -4s infinite;
-  -moz-animation: shiningStar 24s -4s infinite;
-  -ms-animation: shiningStar 24s -4s infinite;
-}
-
-.s33 {
-  height: 2px;
-  left: 33%;
-  top: 91%;
-  width: 2px;
-  animation: shiningStar 18s -23s infinite;
-  -webkit-animation: shiningStar 18s -23s infinite;
-  -moz-animation: shiningStar 18s -23s infinite;
-  -ms-animation: shiningStar 18s -23s infinite;
-}
-
-.s34 {
-  height: 1px;
-  left: 59%;
-  top: 67%;
-  width: 1px;
-  animation: shiningStar 24s -13s infinite;
-  -webkit-animation: shiningStar 24s -13s infinite;
-  -moz-animation: shiningStar 24s -13s infinite;
-  -ms-animation: shiningStar 24s -13s infinite;
-}
-
-.s35 {
-  height: 1px;
-  left: 22%;
-  top: 83%;
-  width: 1px;
-  animation: shiningStar 24s -11s infinite;
-  -webkit-animation: shiningStar 24s -11s infinite;
-  -moz-animation: shiningStar 24s -11s infinite;
-  -ms-animation: shiningStar 24s -11s infinite;
-}
-
-.s36 {
-  height: 1px;
-  left: 68%;
-  top: 17%;
-  width: 1px;
-  animation: shiningStar 17s -22s infinite;
-  -webkit-animation: shiningStar 17s -22s infinite;
-  -moz-animation: shiningStar 17s -22s infinite;
-  -ms-animation: shiningStar 17s -22s infinite;
-}
-
-.s37 {
-  height: 2px;
-  left: 54%;
-  top: 36%;
-  width: 2px;
-  animation: shiningStar 18s -25s infinite;
-  -webkit-animation: shiningStar 18s -25s infinite;
-  -moz-animation: shiningStar 18s -25s infinite;
-  -ms-animation: shiningStar 18s -25s infinite;
-}
-
-.s38 {
-  height: 2px;
-  left: 91%;
-  top: 52%;
-  width: 2px;
-  animation: shiningStar 17s -16s infinite;
-  -webkit-animation: shiningStar 17s -16s infinite;
-  -moz-animation: shiningStar 17s -16s infinite;
-  -ms-animation: shiningStar 17s -16s infinite;
-}
-
-.s39 {
-  height: 2px;
-  left: 81%;
-  top: 71%;
-  width: 2px;
-  animation: shiningStar 13s -8s infinite;
-  -webkit-animation: shiningStar 13s -8s infinite;
-  -moz-animation: shiningStar 13s -8s infinite;
-  -ms-animation: shiningStar 13s -8s infinite;
-}
-
-.s40 {
-  height: 1px;
-  left: 37%;
-  top: 30%;
-  width: 1px;
-  animation: shiningStar 16s -21s infinite;
-  -webkit-animation: shiningStar 16s -21s infinite;
-  -moz-animation: shiningStar 16s -21s infinite;
-  -ms-animation: shiningStar 16s -21s infinite;
-}
-
-.s41 {
-  height: 1px;
-  left: 99%;
-  top: 56%;
-  width: 1px;
-  animation: shiningStar 18s -19s infinite;
-  -webkit-animation: shiningStar 18s -19s infinite;
-  -moz-animation: shiningStar 18s -19s infinite;
-  -ms-animation: shiningStar 18s -19s infinite;
-}
-
-.s42 {
-  height: 1px;
   left: 58%;
-  top: 8%;
-  width: 1px;
-  animation: shiningStar 18s -25s infinite;
-  -webkit-animation: shiningStar 18s -25s infinite;
-  -moz-animation: shiningStar 18s -25s infinite;
-  -ms-animation: shiningStar 18s -25s infinite;
-}
-
-.s43 {
-  height: 1px;
-  left: 67%;
-  top: 54%;
-  width: 1px;
-  animation: shiningStar 13s -2s infinite;
-  -webkit-animation: shiningStar 13s -2s infinite;
-  -moz-animation: shiningStar 13s -2s infinite;
-  -ms-animation: shiningStar 13s -2s infinite;
-}
-
-.s44 {
-  height: 2px;
-  left: 93%;
-  top: 52%;
-  width: 2px;
-  animation: shiningStar 22s -16s infinite;
-  -webkit-animation: shiningStar 22s -16s infinite;
-  -moz-animation: shiningStar 22s -16s infinite;
-  -ms-animation: shiningStar 22s -16s infinite;
-}
-
-.s45 {
-  height: 1px;
-  left: 93%;
-  top: 17%;
-  width: 1px;
-  animation: shiningStar 11s -22s infinite;
-  -webkit-animation: shiningStar 11s -22s infinite;
-  -moz-animation: shiningStar 11s -22s infinite;
-  -ms-animation: shiningStar 11s -22s infinite;
-}
-
-.s46 {
-  height: 1px;
-  left: 42%;
-  top: 29%;
-  width: 1px;
-  animation: shiningStar 13s -22s infinite;
-  -webkit-animation: shiningStar 13s -22s infinite;
-  -moz-animation: shiningStar 13s -22s infinite;
-  -ms-animation: shiningStar 13s -22s infinite;
-}
-
-.s47 {
-  height: 2px;
-  left: 55%;
-  top: 37%;
-  width: 2px;
-  animation: shiningStar 20s -7s infinite;
-  -webkit-animation: shiningStar 20s -7s infinite;
-  -moz-animation: shiningStar 20s -7s infinite;
-  -ms-animation: shiningStar 20s -7s infinite;
-}
-
-.s48 {
-  height: 1px;
-  left: 6%;
-  top: 77%;
-  width: 1px;
-  animation: shiningStar 12s -4s infinite;
-  -webkit-animation: shiningStar 12s -4s infinite;
-  -moz-animation: shiningStar 12s -4s infinite;
-  -ms-animation: shiningStar 12s -4s infinite;
-}
-
-.s49 {
-  height: 2px;
-  left: 45%;
-  top: 9%;
-  width: 2px;
-  animation: shiningStar 24s -18s infinite;
-  -webkit-animation: shiningStar 24s -18s infinite;
-  -moz-animation: shiningStar 24s -18s infinite;
-  -ms-animation: shiningStar 24s -18s infinite;
-}
-
-.s50 {
-  height: 2px;
-  left: 82%;
-  top: 16%;
-  width: 2px;
-  animation: shiningStar 14s -23s infinite;
-  -webkit-animation: shiningStar 14s -23s infinite;
-  -moz-animation: shiningStar 14s -23s infinite;
-  -ms-animation: shiningStar 14s -23s infinite;
-}
-
-.s51 {
-  height: 1px;
-  left: 55%;
-  top: 8%;
-  width: 1px;
-  animation: shiningStar 14s -23s infinite;
-  -webkit-animation: shiningStar 14s -23s infinite;
-  -moz-animation: shiningStar 14s -23s infinite;
-  -ms-animation: shiningStar 14s -23s infinite;
-}
-
-.s52 {
-  height: 1px;
-  left: 58%;
-  top: 13%;
-  width: 1px;
-  animation: shiningStar 20s -1s infinite;
-  -webkit-animation: shiningStar 20s -1s infinite;
-  -moz-animation: shiningStar 20s -1s infinite;
-  -ms-animation: shiningStar 20s -1s infinite;
-}
-
-.s53 {
-  height: 1px;
-  left: 57%;
   top: 87%;
-  width: 1px;
-  animation: shiningStar 14s -10s infinite;
-  -webkit-animation: shiningStar 14s -10s infinite;
-  -moz-animation: shiningStar 14s -10s infinite;
-  -ms-animation: shiningStar 14s -10s infinite;
-}
-
-.s54 {
-  height: 1px;
-  left: 9%;
-  top: 25%;
-  width: 1px;
-  animation: shiningStar 13s -12s infinite;
-  -webkit-animation: shiningStar 13s -12s infinite;
-  -moz-animation: shiningStar 13s -12s infinite;
-  -ms-animation: shiningStar 13s -12s infinite;
-}
-
-.s55 {
-  height: 2px;
-  left: 8%;
-  top: 90%;
-  width: 2px;
-  animation: shiningStar 15s -14s infinite;
-  -webkit-animation: shiningStar 15s -14s infinite;
-  -moz-animation: shiningStar 15s -14s infinite;
-  -ms-animation: shiningStar 15s -14s infinite;
-}
-
-.s56 {
-  height: 2px;
-  left: 8%;
-  top: 93%;
-  width: 2px;
-  animation: shiningStar 23s -23s infinite;
-  -webkit-animation: shiningStar 23s -23s infinite;
-  -moz-animation: shiningStar 23s -23s infinite;
-  -ms-animation: shiningStar 23s -23s infinite;
-}
-
-.s57 {
-  height: 2px;
-  left: 63%;
-  top: 99%;
-  width: 2px;
-  animation: shiningStar 21s -20s infinite;
-  -webkit-animation: shiningStar 21s -20s infinite;
-  -moz-animation: shiningStar 21s -20s infinite;
-  -ms-animation: shiningStar 21s -20s infinite;
-}
-
-.s58 {
-  height: 2px;
-  left: 80%;
-  top: 7%;
-  width: 2px;
-  animation: shiningStar 14s -16s infinite;
-  -webkit-animation: shiningStar 14s -16s infinite;
-  -moz-animation: shiningStar 14s -16s infinite;
-  -ms-animation: shiningStar 14s -16s infinite;
-}
-
-.s59 {
-  height: 1px;
-  left: 36%;
-  top: 18%;
-  width: 1px;
-  animation: shiningStar 18s -17s infinite;
-  -webkit-animation: shiningStar 18s -17s infinite;
-  -moz-animation: shiningStar 18s -17s infinite;
-  -ms-animation: shiningStar 18s -17s infinite;
-}
-
-.s60 {
-  height: 1px;
-  left: 24%;
-  top: 20%;
-  width: 1px;
-  animation: shiningStar 21s -21s infinite;
-  -webkit-animation: shiningStar 21s -21s infinite;
-  -moz-animation: shiningStar 21s -21s infinite;
-  -ms-animation: shiningStar 21s -21s infinite;
-}
-
-.s61 {
-  height: 1px;
-  left: 48%;
-  top: 38%;
-  width: 1px;
-  animation: shiningStar 20s -14s infinite;
-  -webkit-animation: shiningStar 20s -14s infinite;
-  -moz-animation: shiningStar 20s -14s infinite;
-  -ms-animation: shiningStar 20s -14s infinite;
-}
-
-.s62 {
-  height: 2px;
-  left: 5%;
-  top: 47%;
-  width: 2px;
-  animation: shiningStar 12s -19s infinite;
-  -webkit-animation: shiningStar 12s -19s infinite;
-  -moz-animation: shiningStar 12s -19s infinite;
-  -ms-animation: shiningStar 12s -19s infinite;
-}
-
-.s63 {
-  height: 2px;
-  left: 43%;
-  top: 38%;
-  width: 2px;
-  animation: shiningStar 22s -10s infinite;
-  -webkit-animation: shiningStar 22s -10s infinite;
-  -moz-animation: shiningStar 22s -10s infinite;
-  -ms-animation: shiningStar 22s -10s infinite;
-}
-
-.s64 {
-  height: 2px;
-  left: 38%;
-  top: 5%;
-  width: 2px;
-  animation: shiningStar 11s -14s infinite;
-  -webkit-animation: shiningStar 11s -14s infinite;
-  -moz-animation: shiningStar 11s -14s infinite;
-  -ms-animation: shiningStar 11s -14s infinite;
-}
-
-.s65 {
-  height: 1px;
-  left: 67%;
-  top: 75%;
-  width: 1px;
-  animation: shiningStar 13s -24s infinite;
-  -webkit-animation: shiningStar 13s -24s infinite;
-  -moz-animation: shiningStar 13s -24s infinite;
-  -ms-animation: shiningStar 13s -24s infinite;
-}
-
-.s66 {
-  height: 1px;
-  left: 2%;
-  top: 14%;
-  width: 1px;
-  animation: shiningStar 11s -4s infinite;
-  -webkit-animation: shiningStar 11s -4s infinite;
-  -moz-animation: shiningStar 11s -4s infinite;
-  -ms-animation: shiningStar 11s -4s infinite;
-}
-
-.s67 {
-  height: 1px;
-  left: 64%;
-  top: 39%;
-  width: 1px;
-  animation: shiningStar 24s -14s infinite;
-  -webkit-animation: shiningStar 24s -14s infinite;
-  -moz-animation: shiningStar 24s -14s infinite;
-  -ms-animation: shiningStar 24s -14s infinite;
-}
-
-.s68 {
-  height: 2px;
-  left: 69%;
-  top: 55%;
-  width: 2px;
-  animation: shiningStar 14s -25s infinite;
-  -webkit-animation: shiningStar 14s -25s infinite;
-  -moz-animation: shiningStar 14s -25s infinite;
-  -ms-animation: shiningStar 14s -25s infinite;
-}
-
-.s69 {
-  height: 1px;
-  left: 6%;
-  top: 96%;
-  width: 1px;
-  animation: shiningStar 21s -22s infinite;
-  -webkit-animation: shiningStar 21s -22s infinite;
-  -moz-animation: shiningStar 21s -22s infinite;
-  -ms-animation: shiningStar 21s -22s infinite;
-}
-
-.s70 {
-  height: 1px;
-  left: 97%;
-  top: 63%;
-  width: 1px;
-  animation: shiningStar 18s -22s infinite;
-  -webkit-animation: shiningStar 18s -22s infinite;
-  -moz-animation: shiningStar 18s -22s infinite;
-  -ms-animation: shiningStar 18s -22s infinite;
-}
-
-.s71 {
-  height: 2px;
-  left: 96%;
-  top: 32%;
-  width: 2px;
-  animation: shiningStar 17s -5s infinite;
-  -webkit-animation: shiningStar 17s -5s infinite;
-  -moz-animation: shiningStar 17s -5s infinite;
-  -ms-animation: shiningStar 17s -5s infinite;
-}
-
-.s72 {
-  height: 2px;
-  left: 83%;
-  top: 68%;
   width: 2px;
   animation: shiningStar 20s -16s infinite;
   -webkit-animation: shiningStar 20s -16s infinite;
@@ -2289,142 +1499,208 @@ a:hover {
   -ms-animation: shiningStar 20s -16s infinite;
 }
 
-.s73 {
+.s6 {
   height: 2px;
-  left: 10%;
-  top: 9%;
+  left: 9%;
+  top: 80%;
   width: 2px;
-  animation: shiningStar 11s -24s infinite;
-  -webkit-animation: shiningStar 11s -24s infinite;
-  -moz-animation: shiningStar 11s -24s infinite;
-  -ms-animation: shiningStar 11s -24s infinite;
+  animation: shiningStar 22s -17s infinite;
+  -webkit-animation: shiningStar 22s -17s infinite;
+  -moz-animation: shiningStar 22s -17s infinite;
+  -ms-animation: shiningStar 22s -17s infinite;
 }
 
-.s74 {
-  height: 1px;
-  left: 20%;
-  top: 93%;
-  width: 1px;
-  animation: shiningStar 18s -10s infinite;
-  -webkit-animation: shiningStar 18s -10s infinite;
-  -moz-animation: shiningStar 18s -10s infinite;
-  -ms-animation: shiningStar 18s -10s infinite;
+.s7 {
+  height: 2px;
+  left: 99%;
+  top: 35%;
+  width: 2px;
+  animation: shiningStar 24s -14s infinite;
+  -webkit-animation: shiningStar 24s -14s infinite;
+  -moz-animation: shiningStar 24s -14s infinite;
+  -ms-animation: shiningStar 24s -14s infinite;
 }
 
-.s75 {
+.s8 {
   height: 1px;
-  left: 97%;
-  top: 58%;
+  left: 54%;
+  top: 20%;
   width: 1px;
-  animation: shiningStar 21s -1s infinite;
-  -webkit-animation: shiningStar 21s -1s infinite;
-  -moz-animation: shiningStar 21s -1s infinite;
-  -ms-animation: shiningStar 21s -1s infinite;
+  animation: shiningStar 22s -9s infinite;
+  -webkit-animation: shiningStar 22s -9s infinite;
+  -moz-animation: shiningStar 22s -9s infinite;
+  -ms-animation: shiningStar 22s -9s infinite;
 }
 
-.s76 {
-  height: 1px;
-  left: 47%;
-  top: 81%;
-  width: 1px;
+.s9 {
+  height: 2px;
+  left: 29%;
+  top: 100%;
+  width: 2px;
+  animation: shiningStar 20s -22s infinite;
+  -webkit-animation: shiningStar 20s -22s infinite;
+  -moz-animation: shiningStar 20s -22s infinite;
+  -ms-animation: shiningStar 20s -22s infinite;
+}
+
+.s10 {
+  height: 2px;
+  left: 3%;
+  top: 69%;
+  width: 2px;
   animation: shiningStar 15s -24s infinite;
   -webkit-animation: shiningStar 15s -24s infinite;
   -moz-animation: shiningStar 15s -24s infinite;
   -ms-animation: shiningStar 15s -24s infinite;
 }
 
-.s77 {
+.s11 {
   height: 1px;
-  left: 23%;
-  top: 25%;
+  left: 62%;
+  top: 3%;
   width: 1px;
-  animation: shiningStar 20s -10s infinite;
-  -webkit-animation: shiningStar 20s -10s infinite;
-  -moz-animation: shiningStar 20s -10s infinite;
-  -ms-animation: shiningStar 20s -10s infinite;
+  animation: shiningStar 24s -8s infinite;
+  -webkit-animation: shiningStar 24s -8s infinite;
+  -moz-animation: shiningStar 24s -8s infinite;
+  -ms-animation: shiningStar 24s -8s infinite;
 }
 
-.s78 {
-  height: 1px;
-  left: 33%;
-  top: 67%;
-  width: 1px;
-  animation: shiningStar 22s -10s infinite;
-  -webkit-animation: shiningStar 22s -10s infinite;
-  -moz-animation: shiningStar 22s -10s infinite;
-  -ms-animation: shiningStar 22s -10s infinite;
-}
-
-.s79 {
-  height: 1px;
-  left: 70%;
-  top: 84%;
-  width: 1px;
-  animation: shiningStar 25s -10s infinite;
-  -webkit-animation: shiningStar 25s -10s infinite;
-  -moz-animation: shiningStar 25s -10s infinite;
-  -ms-animation: shiningStar 25s -10s infinite;
-}
-
-.s80 {
-  height: 1px;
-  left: 28%;
-  top: 66%;
-  width: 1px;
-  animation: shiningStar 17s -1s infinite;
-  -webkit-animation: shiningStar 17s -1s infinite;
-  -moz-animation: shiningStar 17s -1s infinite;
-  -ms-animation: shiningStar 17s -1s infinite;
-}
-
-.s81 {
-  height: 1px;
-  left: 59%;
-  top: 75%;
-  width: 1px;
-  animation: shiningStar 16s -15s infinite;
-  -webkit-animation: shiningStar 16s -15s infinite;
-  -moz-animation: shiningStar 16s -15s infinite;
-  -ms-animation: shiningStar 16s -15s infinite;
-}
-
-.s82 {
-  height: 1px;
-  left: 6%;
-  top: 58%;
-  width: 1px;
-  animation: shiningStar 16s -10s infinite;
-  -webkit-animation: shiningStar 16s -10s infinite;
-  -moz-animation: shiningStar 16s -10s infinite;
-  -ms-animation: shiningStar 16s -10s infinite;
-}
-
-.s83 {
+.s12 {
   height: 2px;
-  left: 6%;
-  top: 13%;
+  left: 58%;
+  top: 90%;
   width: 2px;
-  animation: shiningStar 13s -5s infinite;
-  -webkit-animation: shiningStar 13s -5s infinite;
-  -moz-animation: shiningStar 13s -5s infinite;
-  -ms-animation: shiningStar 13s -5s infinite;
+  animation: shiningStar 25s -9s infinite;
+  -webkit-animation: shiningStar 25s -9s infinite;
+  -moz-animation: shiningStar 25s -9s infinite;
+  -ms-animation: shiningStar 25s -9s infinite;
 }
 
-.s84 {
+.s13 {
   height: 2px;
-  left: 11%;
-  top: 25%;
+  left: 62%;
+  top: 54%;
   width: 2px;
-  animation: shiningStar 22s -16s infinite;
-  -webkit-animation: shiningStar 22s -16s infinite;
-  -moz-animation: shiningStar 22s -16s infinite;
-  -ms-animation: shiningStar 22s -16s infinite;
+  animation: shiningStar 21s -4s infinite;
+  -webkit-animation: shiningStar 21s -4s infinite;
+  -moz-animation: shiningStar 21s -4s infinite;
+  -ms-animation: shiningStar 21s -4s infinite;
 }
 
-.s85 {
+.s14 {
   height: 2px;
-  left: 3%;
-  top: 78%;
+  left: 38%;
+  top: 42%;
+  width: 2px;
+  animation: shiningStar 14s -1s infinite;
+  -webkit-animation: shiningStar 14s -1s infinite;
+  -moz-animation: shiningStar 14s -1s infinite;
+  -ms-animation: shiningStar 14s -1s infinite;
+}
+
+.s15 {
+  height: 2px;
+  left: 51%;
+  top: 49%;
+  width: 2px;
+  animation: shiningStar 13s -9s infinite;
+  -webkit-animation: shiningStar 13s -9s infinite;
+  -moz-animation: shiningStar 13s -9s infinite;
+  -ms-animation: shiningStar 13s -9s infinite;
+}
+
+.s16 {
+  height: 2px;
+  left: 50%;
+  top: 69%;
+  width: 2px;
+  animation: shiningStar 14s -3s infinite;
+  -webkit-animation: shiningStar 14s -3s infinite;
+  -moz-animation: shiningStar 14s -3s infinite;
+  -ms-animation: shiningStar 14s -3s infinite;
+}
+
+.s17 {
+  height: 1px;
+  left: 100%;
+  top: 23%;
+  width: 1px;
+  animation: shiningStar 19s -5s infinite;
+  -webkit-animation: shiningStar 19s -5s infinite;
+  -moz-animation: shiningStar 19s -5s infinite;
+  -ms-animation: shiningStar 19s -5s infinite;
+}
+
+.s18 {
+  height: 2px;
+  left: 20%;
+  top: 79%;
+  width: 2px;
+  animation: shiningStar 12s -21s infinite;
+  -webkit-animation: shiningStar 12s -21s infinite;
+  -moz-animation: shiningStar 12s -21s infinite;
+  -ms-animation: shiningStar 12s -21s infinite;
+}
+
+.s19 {
+  height: 1px;
+  left: 17%;
+  top: 71%;
+  width: 1px;
+  animation: shiningStar 17s -21s infinite;
+  -webkit-animation: shiningStar 17s -21s infinite;
+  -moz-animation: shiningStar 17s -21s infinite;
+  -ms-animation: shiningStar 17s -21s infinite;
+}
+
+.s20 {
+  height: 2px;
+  left: 12%;
+  top: 51%;
+  width: 2px;
+  animation: shiningStar 21s -20s infinite;
+  -webkit-animation: shiningStar 21s -20s infinite;
+  -moz-animation: shiningStar 21s -20s infinite;
+  -ms-animation: shiningStar 21s -20s infinite;
+}
+
+.s21 {
+  height: 2px;
+  left: 27%;
+  top: 54%;
+  width: 2px;
+  animation: shiningStar 23s -7s infinite;
+  -webkit-animation: shiningStar 23s -7s infinite;
+  -moz-animation: shiningStar 23s -7s infinite;
+  -ms-animation: shiningStar 23s -7s infinite;
+}
+
+.s22 {
+  height: 1px;
+  left: 85%;
+  top: 72%;
+  width: 1px;
+  animation: shiningStar 16s -1s infinite;
+  -webkit-animation: shiningStar 16s -1s infinite;
+  -moz-animation: shiningStar 16s -1s infinite;
+  -ms-animation: shiningStar 16s -1s infinite;
+}
+
+.s23 {
+  height: 2px;
+  left: 29%;
+  top: 47%;
+  width: 2px;
+  animation: shiningStar 22s -5s infinite;
+  -webkit-animation: shiningStar 22s -5s infinite;
+  -moz-animation: shiningStar 22s -5s infinite;
+  -ms-animation: shiningStar 22s -5s infinite;
+}
+
+.s24 {
+  height: 2px;
+  left: 24%;
+  top: 34%;
   width: 2px;
   animation: shiningStar 23s -23s infinite;
   -webkit-animation: shiningStar 23s -23s infinite;
@@ -2432,32 +1708,637 @@ a:hover {
   -ms-animation: shiningStar 23s -23s infinite;
 }
 
-.s86 {
-  height: 1px;
-  left: 84%;
-  top: 12%;
-  width: 1px;
-  animation: shiningStar 22s -15s infinite;
-  -webkit-animation: shiningStar 22s -15s infinite;
-  -moz-animation: shiningStar 22s -15s infinite;
-  -ms-animation: shiningStar 22s -15s infinite;
-}
-
-.s87 {
+.s25 {
   height: 2px;
-  left: 73%;
-  top: 35%;
+  left: 34%;
+  top: 27%;
   width: 2px;
-  animation: shiningStar 11s -8s infinite;
-  -webkit-animation: shiningStar 11s -8s infinite;
-  -moz-animation: shiningStar 11s -8s infinite;
-  -ms-animation: shiningStar 11s -8s infinite;
+  animation: shiningStar 12s -2s infinite;
+  -webkit-animation: shiningStar 12s -2s infinite;
+  -moz-animation: shiningStar 12s -2s infinite;
+  -ms-animation: shiningStar 12s -2s infinite;
 }
 
-.s88 {
+.s26 {
+  height: 2px;
+  left: 12%;
+  top: 62%;
+  width: 2px;
+  animation: shiningStar 16s -5s infinite;
+  -webkit-animation: shiningStar 16s -5s infinite;
+  -moz-animation: shiningStar 16s -5s infinite;
+  -ms-animation: shiningStar 16s -5s infinite;
+}
+
+.s27 {
+  height: 1px;
+  left: 45%;
+  top: 32%;
+  width: 1px;
+  animation: shiningStar 21s -21s infinite;
+  -webkit-animation: shiningStar 21s -21s infinite;
+  -moz-animation: shiningStar 21s -21s infinite;
+  -ms-animation: shiningStar 21s -21s infinite;
+}
+
+.s28 {
+  height: 1px;
+  left: 42%;
+  top: 60%;
+  width: 1px;
+  animation: shiningStar 13s -17s infinite;
+  -webkit-animation: shiningStar 13s -17s infinite;
+  -moz-animation: shiningStar 13s -17s infinite;
+  -ms-animation: shiningStar 13s -17s infinite;
+}
+
+.s29 {
+  height: 2px;
+  left: 70%;
+  top: 63%;
+  width: 2px;
+  animation: shiningStar 15s -6s infinite;
+  -webkit-animation: shiningStar 15s -6s infinite;
+  -moz-animation: shiningStar 15s -6s infinite;
+  -ms-animation: shiningStar 15s -6s infinite;
+}
+
+.s30 {
+  height: 1px;
+  left: 9%;
+  top: 78%;
+  width: 1px;
+  animation: shiningStar 25s -12s infinite;
+  -webkit-animation: shiningStar 25s -12s infinite;
+  -moz-animation: shiningStar 25s -12s infinite;
+  -ms-animation: shiningStar 25s -12s infinite;
+}
+
+.s31 {
+  height: 1px;
+  left: 24%;
+  top: 91%;
+  width: 1px;
+  animation: shiningStar 11s -21s infinite;
+  -webkit-animation: shiningStar 11s -21s infinite;
+  -moz-animation: shiningStar 11s -21s infinite;
+  -ms-animation: shiningStar 11s -21s infinite;
+}
+
+.s32 {
+  height: 1px;
+  left: 54%;
+  top: 60%;
+  width: 1px;
+  animation: shiningStar 24s -11s infinite;
+  -webkit-animation: shiningStar 24s -11s infinite;
+  -moz-animation: shiningStar 24s -11s infinite;
+  -ms-animation: shiningStar 24s -11s infinite;
+}
+
+.s33 {
+  height: 2px;
+  left: 54%;
+  top: 74%;
+  width: 2px;
+  animation: shiningStar 15s -22s infinite;
+  -webkit-animation: shiningStar 15s -22s infinite;
+  -moz-animation: shiningStar 15s -22s infinite;
+  -ms-animation: shiningStar 15s -22s infinite;
+}
+
+.s34 {
+  height: 1px;
+  left: 60%;
+  top: 62%;
+  width: 1px;
+  animation: shiningStar 19s -20s infinite;
+  -webkit-animation: shiningStar 19s -20s infinite;
+  -moz-animation: shiningStar 19s -20s infinite;
+  -ms-animation: shiningStar 19s -20s infinite;
+}
+
+.s35 {
+  height: 1px;
+  left: 68%;
+  top: 56%;
+  width: 1px;
+  animation: shiningStar 19s -16s infinite;
+  -webkit-animation: shiningStar 19s -16s infinite;
+  -moz-animation: shiningStar 19s -16s infinite;
+  -ms-animation: shiningStar 19s -16s infinite;
+}
+
+.s36 {
+  height: 2px;
+  left: 67%;
+  top: 74%;
+  width: 2px;
+  animation: shiningStar 14s -2s infinite;
+  -webkit-animation: shiningStar 14s -2s infinite;
+  -moz-animation: shiningStar 14s -2s infinite;
+  -ms-animation: shiningStar 14s -2s infinite;
+}
+
+.s37 {
+  height: 2px;
+  left: 79%;
+  top: 26%;
+  width: 2px;
+  animation: shiningStar 22s -20s infinite;
+  -webkit-animation: shiningStar 22s -20s infinite;
+  -moz-animation: shiningStar 22s -20s infinite;
+  -ms-animation: shiningStar 22s -20s infinite;
+}
+
+.s38 {
+  height: 1px;
+  left: 32%;
+  top: 99%;
+  width: 1px;
+  animation: shiningStar 18s -23s infinite;
+  -webkit-animation: shiningStar 18s -23s infinite;
+  -moz-animation: shiningStar 18s -23s infinite;
+  -ms-animation: shiningStar 18s -23s infinite;
+}
+
+.s39 {
+  height: 2px;
+  left: 58%;
+  top: 34%;
+  width: 2px;
+  animation: shiningStar 17s -12s infinite;
+  -webkit-animation: shiningStar 17s -12s infinite;
+  -moz-animation: shiningStar 17s -12s infinite;
+  -ms-animation: shiningStar 17s -12s infinite;
+}
+
+.s40 {
+  height: 1px;
+  left: 90%;
+  top: 40%;
+  width: 1px;
+  animation: shiningStar 20s -25s infinite;
+  -webkit-animation: shiningStar 20s -25s infinite;
+  -moz-animation: shiningStar 20s -25s infinite;
+  -ms-animation: shiningStar 20s -25s infinite;
+}
+
+.s41 {
+  height: 1px;
+  left: 58%;
+  top: 95%;
+  width: 1px;
+  animation: shiningStar 12s -17s infinite;
+  -webkit-animation: shiningStar 12s -17s infinite;
+  -moz-animation: shiningStar 12s -17s infinite;
+  -ms-animation: shiningStar 12s -17s infinite;
+}
+
+.s42 {
+  height: 1px;
+  left: 76%;
+  top: 82%;
+  width: 1px;
+  animation: shiningStar 14s -6s infinite;
+  -webkit-animation: shiningStar 14s -6s infinite;
+  -moz-animation: shiningStar 14s -6s infinite;
+  -ms-animation: shiningStar 14s -6s infinite;
+}
+
+.s43 {
+  height: 2px;
+  left: 4%;
+  top: 63%;
+  width: 2px;
+  animation: shiningStar 21s -6s infinite;
+  -webkit-animation: shiningStar 21s -6s infinite;
+  -moz-animation: shiningStar 21s -6s infinite;
+  -ms-animation: shiningStar 21s -6s infinite;
+}
+
+.s44 {
+  height: 1px;
+  left: 30%;
+  top: 46%;
+  width: 1px;
+  animation: shiningStar 14s -18s infinite;
+  -webkit-animation: shiningStar 14s -18s infinite;
+  -moz-animation: shiningStar 14s -18s infinite;
+  -ms-animation: shiningStar 14s -18s infinite;
+}
+
+.s45 {
+  height: 1px;
+  left: 23%;
+  top: 83%;
+  width: 1px;
+  animation: shiningStar 16s -13s infinite;
+  -webkit-animation: shiningStar 16s -13s infinite;
+  -moz-animation: shiningStar 16s -13s infinite;
+  -ms-animation: shiningStar 16s -13s infinite;
+}
+
+.s46 {
+  height: 1px;
+  left: 83%;
+  top: 28%;
+  width: 1px;
+  animation: shiningStar 15s -14s infinite;
+  -webkit-animation: shiningStar 15s -14s infinite;
+  -moz-animation: shiningStar 15s -14s infinite;
+  -ms-animation: shiningStar 15s -14s infinite;
+}
+
+.s47 {
+  height: 1px;
+  left: 59%;
+  top: 3%;
+  width: 1px;
+  animation: shiningStar 18s -21s infinite;
+  -webkit-animation: shiningStar 18s -21s infinite;
+  -moz-animation: shiningStar 18s -21s infinite;
+  -ms-animation: shiningStar 18s -21s infinite;
+}
+
+.s48 {
   height: 2px;
   left: 96%;
+  top: 84%;
+  width: 2px;
+  animation: shiningStar 19s -8s infinite;
+  -webkit-animation: shiningStar 19s -8s infinite;
+  -moz-animation: shiningStar 19s -8s infinite;
+  -ms-animation: shiningStar 19s -8s infinite;
+}
+
+.s49 {
+  height: 2px;
+  left: 59%;
+  top: 80%;
+  width: 2px;
+  animation: shiningStar 19s -12s infinite;
+  -webkit-animation: shiningStar 19s -12s infinite;
+  -moz-animation: shiningStar 19s -12s infinite;
+  -ms-animation: shiningStar 19s -12s infinite;
+}
+
+.s50 {
+  height: 2px;
+  left: 50%;
+  top: 69%;
+  width: 2px;
+  animation: shiningStar 19s -5s infinite;
+  -webkit-animation: shiningStar 19s -5s infinite;
+  -moz-animation: shiningStar 19s -5s infinite;
+  -ms-animation: shiningStar 19s -5s infinite;
+}
+
+.s51 {
+  height: 2px;
+  left: 85%;
+  top: 23%;
+  width: 2px;
+  animation: shiningStar 14s -25s infinite;
+  -webkit-animation: shiningStar 14s -25s infinite;
+  -moz-animation: shiningStar 14s -25s infinite;
+  -ms-animation: shiningStar 14s -25s infinite;
+}
+
+.s52 {
+  height: 2px;
+  left: 65%;
+  top: 7%;
+  width: 2px;
+  animation: shiningStar 15s -4s infinite;
+  -webkit-animation: shiningStar 15s -4s infinite;
+  -moz-animation: shiningStar 15s -4s infinite;
+  -ms-animation: shiningStar 15s -4s infinite;
+}
+
+.s53 {
+  height: 1px;
+  left: 61%;
+  top: 29%;
+  width: 1px;
+  animation: shiningStar 12s -15s infinite;
+  -webkit-animation: shiningStar 12s -15s infinite;
+  -moz-animation: shiningStar 12s -15s infinite;
+  -ms-animation: shiningStar 12s -15s infinite;
+}
+
+.s54 {
+  height: 1px;
+  left: 86%;
+  top: 23%;
+  width: 1px;
+  animation: shiningStar 16s -5s infinite;
+  -webkit-animation: shiningStar 16s -5s infinite;
+  -moz-animation: shiningStar 16s -5s infinite;
+  -ms-animation: shiningStar 16s -5s infinite;
+}
+
+.s55 {
+  height: 2px;
+  left: 33%;
+  top: 7%;
+  width: 2px;
+  animation: shiningStar 24s -3s infinite;
+  -webkit-animation: shiningStar 24s -3s infinite;
+  -moz-animation: shiningStar 24s -3s infinite;
+  -ms-animation: shiningStar 24s -3s infinite;
+}
+
+.s56 {
+  height: 2px;
+  left: 23%;
+  top: 58%;
+  width: 2px;
+  animation: shiningStar 17s -14s infinite;
+  -webkit-animation: shiningStar 17s -14s infinite;
+  -moz-animation: shiningStar 17s -14s infinite;
+  -ms-animation: shiningStar 17s -14s infinite;
+}
+
+.s57 {
+  height: 2px;
+  left: 60%;
+  top: 6%;
+  width: 2px;
+  animation: shiningStar 17s -18s infinite;
+  -webkit-animation: shiningStar 17s -18s infinite;
+  -moz-animation: shiningStar 17s -18s infinite;
+  -ms-animation: shiningStar 17s -18s infinite;
+}
+
+.s58 {
+  height: 2px;
+  left: 78%;
+  top: 27%;
+  width: 2px;
+  animation: shiningStar 18s -7s infinite;
+  -webkit-animation: shiningStar 18s -7s infinite;
+  -moz-animation: shiningStar 18s -7s infinite;
+  -ms-animation: shiningStar 18s -7s infinite;
+}
+
+.s59 {
+  height: 2px;
+  left: 85%;
+  top: 95%;
+  width: 2px;
+  animation: shiningStar 21s -13s infinite;
+  -webkit-animation: shiningStar 21s -13s infinite;
+  -moz-animation: shiningStar 21s -13s infinite;
+  -ms-animation: shiningStar 21s -13s infinite;
+}
+
+.s60 {
+  height: 2px;
+  left: 96%;
+  top: 53%;
+  width: 2px;
+  animation: shiningStar 12s -6s infinite;
+  -webkit-animation: shiningStar 12s -6s infinite;
+  -moz-animation: shiningStar 12s -6s infinite;
+  -ms-animation: shiningStar 12s -6s infinite;
+}
+
+.s61 {
+  height: 2px;
+  left: 66%;
+  top: 86%;
+  width: 2px;
+  animation: shiningStar 19s -21s infinite;
+  -webkit-animation: shiningStar 19s -21s infinite;
+  -moz-animation: shiningStar 19s -21s infinite;
+  -ms-animation: shiningStar 19s -21s infinite;
+}
+
+.s62 {
+  height: 1px;
+  left: 82%;
+  top: 38%;
+  width: 1px;
+  animation: shiningStar 13s -10s infinite;
+  -webkit-animation: shiningStar 13s -10s infinite;
+  -moz-animation: shiningStar 13s -10s infinite;
+  -ms-animation: shiningStar 13s -10s infinite;
+}
+
+.s63 {
+  height: 1px;
+  left: 26%;
   top: 61%;
+  width: 1px;
+  animation: shiningStar 18s -20s infinite;
+  -webkit-animation: shiningStar 18s -20s infinite;
+  -moz-animation: shiningStar 18s -20s infinite;
+  -ms-animation: shiningStar 18s -20s infinite;
+}
+
+.s64 {
+  height: 1px;
+  left: 62%;
+  top: 73%;
+  width: 1px;
+  animation: shiningStar 13s -19s infinite;
+  -webkit-animation: shiningStar 13s -19s infinite;
+  -moz-animation: shiningStar 13s -19s infinite;
+  -ms-animation: shiningStar 13s -19s infinite;
+}
+
+.s65 {
+  height: 2px;
+  left: 14%;
+  top: 46%;
+  width: 2px;
+  animation: shiningStar 24s -20s infinite;
+  -webkit-animation: shiningStar 24s -20s infinite;
+  -moz-animation: shiningStar 24s -20s infinite;
+  -ms-animation: shiningStar 24s -20s infinite;
+}
+
+.s66 {
+  height: 2px;
+  left: 58%;
+  top: 16%;
+  width: 2px;
+  animation: shiningStar 24s -2s infinite;
+  -webkit-animation: shiningStar 24s -2s infinite;
+  -moz-animation: shiningStar 24s -2s infinite;
+  -ms-animation: shiningStar 24s -2s infinite;
+}
+
+.s67 {
+  height: 2px;
+  left: 43%;
+  top: 85%;
+  width: 2px;
+  animation: shiningStar 22s -13s infinite;
+  -webkit-animation: shiningStar 22s -13s infinite;
+  -moz-animation: shiningStar 22s -13s infinite;
+  -ms-animation: shiningStar 22s -13s infinite;
+}
+
+.s68 {
+  height: 1px;
+  left: 48%;
+  top: 43%;
+  width: 1px;
+  animation: shiningStar 11s -22s infinite;
+  -webkit-animation: shiningStar 11s -22s infinite;
+  -moz-animation: shiningStar 11s -22s infinite;
+  -ms-animation: shiningStar 11s -22s infinite;
+}
+
+.s69 {
+  height: 2px;
+  left: 67%;
+  top: 7%;
+  width: 2px;
+  animation: shiningStar 20s -19s infinite;
+  -webkit-animation: shiningStar 20s -19s infinite;
+  -moz-animation: shiningStar 20s -19s infinite;
+  -ms-animation: shiningStar 20s -19s infinite;
+}
+
+.s70 {
+  height: 1px;
+  left: 61%;
+  top: 64%;
+  width: 1px;
+  animation: shiningStar 14s -14s infinite;
+  -webkit-animation: shiningStar 14s -14s infinite;
+  -moz-animation: shiningStar 14s -14s infinite;
+  -ms-animation: shiningStar 14s -14s infinite;
+}
+
+.s71 {
+  height: 2px;
+  left: 2%;
+  top: 97%;
+  width: 2px;
+  animation: shiningStar 12s -6s infinite;
+  -webkit-animation: shiningStar 12s -6s infinite;
+  -moz-animation: shiningStar 12s -6s infinite;
+  -ms-animation: shiningStar 12s -6s infinite;
+}
+
+.s72 {
+  height: 2px;
+  left: 69%;
+  top: 74%;
+  width: 2px;
+  animation: shiningStar 21s -24s infinite;
+  -webkit-animation: shiningStar 21s -24s infinite;
+  -moz-animation: shiningStar 21s -24s infinite;
+  -ms-animation: shiningStar 21s -24s infinite;
+}
+
+.s73 {
+  height: 1px;
+  left: 66%;
+  top: 97%;
+  width: 1px;
+  animation: shiningStar 16s -8s infinite;
+  -webkit-animation: shiningStar 16s -8s infinite;
+  -moz-animation: shiningStar 16s -8s infinite;
+  -ms-animation: shiningStar 16s -8s infinite;
+}
+
+.s74 {
+  height: 1px;
+  left: 65%;
+  top: 60%;
+  width: 1px;
+  animation: shiningStar 17s -19s infinite;
+  -webkit-animation: shiningStar 17s -19s infinite;
+  -moz-animation: shiningStar 17s -19s infinite;
+  -ms-animation: shiningStar 17s -19s infinite;
+}
+
+.s75 {
+  height: 2px;
+  left: 7%;
+  top: 14%;
+  width: 2px;
+  animation: shiningStar 24s -8s infinite;
+  -webkit-animation: shiningStar 24s -8s infinite;
+  -moz-animation: shiningStar 24s -8s infinite;
+  -ms-animation: shiningStar 24s -8s infinite;
+}
+
+.s76 {
+  height: 2px;
+  left: 45%;
+  top: 90%;
+  width: 2px;
+  animation: shiningStar 15s -3s infinite;
+  -webkit-animation: shiningStar 15s -3s infinite;
+  -moz-animation: shiningStar 15s -3s infinite;
+  -ms-animation: shiningStar 15s -3s infinite;
+}
+
+.s77 {
+  height: 1px;
+  left: 86%;
+  top: 58%;
+  width: 1px;
+  animation: shiningStar 21s -20s infinite;
+  -webkit-animation: shiningStar 21s -20s infinite;
+  -moz-animation: shiningStar 21s -20s infinite;
+  -ms-animation: shiningStar 21s -20s infinite;
+}
+
+.s78 {
+  height: 2px;
+  left: 38%;
+  top: 5%;
+  width: 2px;
+  animation: shiningStar 22s -1s infinite;
+  -webkit-animation: shiningStar 22s -1s infinite;
+  -moz-animation: shiningStar 22s -1s infinite;
+  -ms-animation: shiningStar 22s -1s infinite;
+}
+
+.s79 {
+  height: 2px;
+  left: 59%;
+  top: 84%;
+  width: 2px;
+  animation: shiningStar 18s -15s infinite;
+  -webkit-animation: shiningStar 18s -15s infinite;
+  -moz-animation: shiningStar 18s -15s infinite;
+  -ms-animation: shiningStar 18s -15s infinite;
+}
+
+.s80 {
+  height: 2px;
+  left: 32%;
+  top: 77%;
+  width: 2px;
+  animation: shiningStar 22s -8s infinite;
+  -webkit-animation: shiningStar 22s -8s infinite;
+  -moz-animation: shiningStar 22s -8s infinite;
+  -ms-animation: shiningStar 22s -8s infinite;
+}
+
+.s81 {
+  height: 1px;
+  left: 66%;
+  top: 71%;
+  width: 1px;
+  animation: shiningStar 15s -1s infinite;
+  -webkit-animation: shiningStar 15s -1s infinite;
+  -moz-animation: shiningStar 15s -1s infinite;
+  -ms-animation: shiningStar 15s -1s infinite;
+}
+
+.s82 {
+  height: 2px;
+  left: 92%;
+  top: 38%;
   width: 2px;
   animation: shiningStar 15s -11s infinite;
   -webkit-animation: shiningStar 15s -11s infinite;
@@ -2465,136 +2346,202 @@ a:hover {
   -ms-animation: shiningStar 15s -11s infinite;
 }
 
+.s83 {
+  height: 1px;
+  left: 6%;
+  top: 4%;
+  width: 1px;
+  animation: shiningStar 14s -25s infinite;
+  -webkit-animation: shiningStar 14s -25s infinite;
+  -moz-animation: shiningStar 14s -25s infinite;
+  -ms-animation: shiningStar 14s -25s infinite;
+}
+
+.s84 {
+  height: 1px;
+  left: 58%;
+  top: 75%;
+  width: 1px;
+  animation: shiningStar 13s -11s infinite;
+  -webkit-animation: shiningStar 13s -11s infinite;
+  -moz-animation: shiningStar 13s -11s infinite;
+  -ms-animation: shiningStar 13s -11s infinite;
+}
+
+.s85 {
+  height: 1px;
+  left: 45%;
+  top: 82%;
+  width: 1px;
+  animation: shiningStar 14s -13s infinite;
+  -webkit-animation: shiningStar 14s -13s infinite;
+  -moz-animation: shiningStar 14s -13s infinite;
+  -ms-animation: shiningStar 14s -13s infinite;
+}
+
+.s86 {
+  height: 2px;
+  left: 67%;
+  top: 48%;
+  width: 2px;
+  animation: shiningStar 18s -14s infinite;
+  -webkit-animation: shiningStar 18s -14s infinite;
+  -moz-animation: shiningStar 18s -14s infinite;
+  -ms-animation: shiningStar 18s -14s infinite;
+}
+
+.s87 {
+  height: 2px;
+  left: 74%;
+  top: 78%;
+  width: 2px;
+  animation: shiningStar 13s -9s infinite;
+  -webkit-animation: shiningStar 13s -9s infinite;
+  -moz-animation: shiningStar 13s -9s infinite;
+  -ms-animation: shiningStar 13s -9s infinite;
+}
+
+.s88 {
+  height: 2px;
+  left: 98%;
+  top: 4%;
+  width: 2px;
+  animation: shiningStar 15s -20s infinite;
+  -webkit-animation: shiningStar 15s -20s infinite;
+  -moz-animation: shiningStar 15s -20s infinite;
+  -ms-animation: shiningStar 15s -20s infinite;
+}
+
 .s89 {
   height: 1px;
-  left: 98%;
-  top: 52%;
+  left: 78%;
+  top: 79%;
   width: 1px;
-  animation: shiningStar 15s -22s infinite;
-  -webkit-animation: shiningStar 15s -22s infinite;
-  -moz-animation: shiningStar 15s -22s infinite;
-  -ms-animation: shiningStar 15s -22s infinite;
+  animation: shiningStar 19s -12s infinite;
+  -webkit-animation: shiningStar 19s -12s infinite;
+  -moz-animation: shiningStar 19s -12s infinite;
+  -ms-animation: shiningStar 19s -12s infinite;
 }
 
 .s90 {
-  height: 2px;
-  left: 8%;
-  top: 13%;
-  width: 2px;
-  animation: shiningStar 17s -19s infinite;
-  -webkit-animation: shiningStar 17s -19s infinite;
-  -moz-animation: shiningStar 17s -19s infinite;
-  -ms-animation: shiningStar 17s -19s infinite;
+  height: 1px;
+  left: 74%;
+  top: 66%;
+  width: 1px;
+  animation: shiningStar 19s -1s infinite;
+  -webkit-animation: shiningStar 19s -1s infinite;
+  -moz-animation: shiningStar 19s -1s infinite;
+  -ms-animation: shiningStar 19s -1s infinite;
 }
 
 .s91 {
   height: 2px;
-  left: 51%;
-  top: 87%;
+  left: 62%;
+  top: 5%;
   width: 2px;
-  animation: shiningStar 11s -24s infinite;
-  -webkit-animation: shiningStar 11s -24s infinite;
-  -moz-animation: shiningStar 11s -24s infinite;
-  -ms-animation: shiningStar 11s -24s infinite;
+  animation: shiningStar 12s -8s infinite;
+  -webkit-animation: shiningStar 12s -8s infinite;
+  -moz-animation: shiningStar 12s -8s infinite;
+  -ms-animation: shiningStar 12s -8s infinite;
 }
 
 .s92 {
-  height: 2px;
-  left: 62%;
-  top: 53%;
-  width: 2px;
-  animation: shiningStar 23s -24s infinite;
-  -webkit-animation: shiningStar 23s -24s infinite;
-  -moz-animation: shiningStar 23s -24s infinite;
-  -ms-animation: shiningStar 23s -24s infinite;
+  height: 1px;
+  left: 47%;
+  top: 32%;
+  width: 1px;
+  animation: shiningStar 23s -22s infinite;
+  -webkit-animation: shiningStar 23s -22s infinite;
+  -moz-animation: shiningStar 23s -22s infinite;
+  -ms-animation: shiningStar 23s -22s infinite;
 }
 
 .s93 {
   height: 2px;
-  left: 42%;
-  top: 2%;
+  left: 61%;
+  top: 38%;
   width: 2px;
-  animation: shiningStar 20s -7s infinite;
-  -webkit-animation: shiningStar 20s -7s infinite;
-  -moz-animation: shiningStar 20s -7s infinite;
-  -ms-animation: shiningStar 20s -7s infinite;
+  animation: shiningStar 24s -12s infinite;
+  -webkit-animation: shiningStar 24s -12s infinite;
+  -moz-animation: shiningStar 24s -12s infinite;
+  -ms-animation: shiningStar 24s -12s infinite;
 }
 
 .s94 {
-  height: 2px;
-  left: 10%;
-  top: 43%;
-  width: 2px;
-  animation: shiningStar 18s -10s infinite;
-  -webkit-animation: shiningStar 18s -10s infinite;
-  -moz-animation: shiningStar 18s -10s infinite;
-  -ms-animation: shiningStar 18s -10s infinite;
+  height: 1px;
+  left: 75%;
+  top: 36%;
+  width: 1px;
+  animation: shiningStar 25s -8s infinite;
+  -webkit-animation: shiningStar 25s -8s infinite;
+  -moz-animation: shiningStar 25s -8s infinite;
+  -ms-animation: shiningStar 25s -8s infinite;
 }
 
 .s95 {
-  height: 2px;
-  left: 38%;
-  top: 21%;
-  width: 2px;
-  animation: shiningStar 25s -23s infinite;
-  -webkit-animation: shiningStar 25s -23s infinite;
-  -moz-animation: shiningStar 25s -23s infinite;
-  -ms-animation: shiningStar 25s -23s infinite;
+  height: 1px;
+  left: 9%;
+  top: 1%;
+  width: 1px;
+  animation: shiningStar 24s -19s infinite;
+  -webkit-animation: shiningStar 24s -19s infinite;
+  -moz-animation: shiningStar 24s -19s infinite;
+  -ms-animation: shiningStar 24s -19s infinite;
 }
 
 .s96 {
-  height: 2px;
-  left: 7%;
-  top: 63%;
-  width: 2px;
-  animation: shiningStar 13s -25s infinite;
-  -webkit-animation: shiningStar 13s -25s infinite;
-  -moz-animation: shiningStar 13s -25s infinite;
-  -ms-animation: shiningStar 13s -25s infinite;
+  height: 1px;
+  left: 29%;
+  top: 15%;
+  width: 1px;
+  animation: shiningStar 23s -11s infinite;
+  -webkit-animation: shiningStar 23s -11s infinite;
+  -moz-animation: shiningStar 23s -11s infinite;
+  -ms-animation: shiningStar 23s -11s infinite;
 }
 
 .s97 {
-  height: 1px;
-  left: 80%;
-  top: 83%;
-  width: 1px;
-  animation: shiningStar 14s -24s infinite;
-  -webkit-animation: shiningStar 14s -24s infinite;
-  -moz-animation: shiningStar 14s -24s infinite;
-  -ms-animation: shiningStar 14s -24s infinite;
+  height: 2px;
+  left: 50%;
+  top: 69%;
+  width: 2px;
+  animation: shiningStar 16s -12s infinite;
+  -webkit-animation: shiningStar 16s -12s infinite;
+  -moz-animation: shiningStar 16s -12s infinite;
+  -ms-animation: shiningStar 16s -12s infinite;
 }
 
 .s98 {
   height: 2px;
-  left: 33%;
-  top: 20%;
+  left: 97%;
+  top: 93%;
   width: 2px;
-  animation: shiningStar 18s -8s infinite;
-  -webkit-animation: shiningStar 18s -8s infinite;
-  -moz-animation: shiningStar 18s -8s infinite;
-  -ms-animation: shiningStar 18s -8s infinite;
+  animation: shiningStar 19s -21s infinite;
+  -webkit-animation: shiningStar 19s -21s infinite;
+  -moz-animation: shiningStar 19s -21s infinite;
+  -ms-animation: shiningStar 19s -21s infinite;
 }
 
 .s99 {
-  height: 2px;
-  left: 82%;
-  top: 68%;
-  width: 2px;
-  animation: shiningStar 23s -23s infinite;
-  -webkit-animation: shiningStar 23s -23s infinite;
-  -moz-animation: shiningStar 23s -23s infinite;
-  -ms-animation: shiningStar 23s -23s infinite;
+  height: 1px;
+  left: 72%;
+  top: 80%;
+  width: 1px;
+  animation: shiningStar 14s -21s infinite;
+  -webkit-animation: shiningStar 14s -21s infinite;
+  -moz-animation: shiningStar 14s -21s infinite;
+  -ms-animation: shiningStar 14s -21s infinite;
 }
 
 .s100 {
   height: 2px;
-  left: 4%;
-  top: 9%;
+  left: 35%;
+  top: 59%;
   width: 2px;
-  animation: shiningStar 23s -5s infinite;
-  -webkit-animation: shiningStar 23s -5s infinite;
-  -moz-animation: shiningStar 23s -5s infinite;
-  -ms-animation: shiningStar 23s -5s infinite;
+  animation: shiningStar 18s -9s infinite;
+  -webkit-animation: shiningStar 18s -9s infinite;
+  -moz-animation: shiningStar 18s -9s infinite;
+  -ms-animation: shiningStar 18s -9s infinite;
 }
 
 @keyframes shiningStar {
@@ -2617,7 +2564,6 @@ a:hover {
     opacity: 1;
   }
 }
-
 @-webkit-keyframes shiningStar {
   0% {
     opacity: 1;
@@ -2638,100 +2584,76 @@ a:hover {
     opacity: 1;
   }
 }
-
 body.raining h2 {
   color: #4a7994;
 }
-
 body.raining header {
   background-color: #4a7994;
 }
-
 body.raining header .toggle_menu, body.raining header .toggle_menu_wheel {
   background-color: #4a7994;
 }
-
 body.raining header .toggle_menu:hover, body.raining header .toggle_menu_wheel:hover {
   background-color: #4a7994;
 }
-
 body.raining header nav ul li a:hover {
   background-color: #4a7994;
 }
-
 body.raining header .magic.active {
   background: rgba(29, 78, 105, 0.9);
 }
-
 body.raining header .magic.active .container ul li a {
   background-color: #4a7994;
 }
-
 body.raining .auto-scroll-to-top {
   background-color: #4a7994;
 }
-
 body.raining #why .thecontent img {
   background-color: #4a7994;
 }
-
 body.raining footer {
   background-color: #4a7994;
 }
-
 body.raining footer .in a {
   color: #ffffff;
 }
-
 body.raining .button, body.raining .btn {
   background-color: #4a7994;
   border: 1px solid #4a7994;
 }
-
 body.night h2 {
   color: #1d4e69;
 }
-
 body.night header {
   background-color: #1d4e69;
 }
-
 body.night header .toggle_menu, body.night header .toggle_menu_wheel {
   background-color: #1d4e69;
 }
-
 body.night header .toggle_menu:hover, body.night header .toggle_menu_wheel:hover {
   background-color: #1d4e69;
 }
-
 body.night header nav ul li a:hover {
   background-color: #1d4e69;
 }
-
 body.night header .magic.active {
   background: rgba(29, 78, 105, 0.9);
 }
-
 body.night header .magic.active .container ul li a {
   background-color: #1d4e69;
 }
-
 body.night .auto-scroll-to-top {
   background-color: #1d4e69;
 }
-
 body.night #why .thecontent img {
   background-color: #1d4e69;
 }
-
 body.night footer {
   background-color: #1d4e69;
 }
-
 body.night footer .in a {
   color: #ffffff;
 }
-
 body.night .button, body.night .btn {
   background-color: #1d4e69;
   border: 1px solid #1d4e69;
@@ -2743,16 +2665,13 @@ body.night .button, body.night .btn {
 
 .language-toggle {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: end;
-  -webkit-justify-content: flex-end;
       -ms-flex-pack: end;
           justify-content: flex-end;
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
       -ms-flex-direction: column;
           flex-direction: column;
   text-transform: uppercase;
@@ -2763,11 +2682,9 @@ body.night .button, body.night .btn {
   right: 2rem;
   bottom: 2rem;
   -webkit-transition: 0.1s;
-  -o-transition: 0.1s;
   transition: 0.1s;
   background-color: #ffffff;
 }
-
 .language-toggle li a {
   border: 1px solid #f3f3ee;
   display: block;
@@ -2775,18 +2692,15 @@ body.night .button, body.night .btn {
   padding: 3px 11px;
   color: #000000;
   -webkit-transition: 0.1s;
-  -o-transition: 0.1s;
   transition: 0.1s;
   margin-bottom: -1px;
 }
-
 .language-toggle li.active > a, .language-toggle li:hover > a, .language-toggle li:focus > a {
   color: #ffffff;
   background-color: #000000;
   border: 1px solid #000000;
   cursor: pointer;
 }
-
 .language-toggle li.current-lang a {
   color: #ffffff;
   background-color: #000000;
@@ -2799,23 +2713,19 @@ body.night .button, body.night .btn {
     padding: 4px 11px;
   }
 }
-
 body.menu--open .language-toggle {
   right: 4rem;
   bottom: 4rem;
 }
-
 body.menu--open .language-toggle li a {
   border: 1px solid #f3f3ee;
   background-color: #000000;
   color: #ffffff;
 }
-
 body.menu--open .language-toggle li.active > a, body.menu--open .language-toggle li:hover > a, body.menu--open .language-toggle li:focus > a {
   color: #000000;
   background-color: #ffffff;
 }
-
 body.menu--open .language-toggle li.current-lang a {
   color: #000000;
   background-color: #ffffff;
@@ -2827,7 +2737,6 @@ body.menu--open .language-toggle li.current-lang a {
     bottom: 2rem;
   }
 }
-
 body.menu--open {
   overflow: hidden;
 }
@@ -2835,26 +2744,21 @@ body.menu--open {
 footer {
   background-color: #1a8bcb;
 }
-
 footer .in {
   padding: 15px 30px;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
-  -webkit-justify-content: space-around;
-      -ms-flex-pack: distribute;
-          justify-content: space-around;
+  -ms-flex-pack: distribute;
+      justify-content: space-around;
   color: #fff9ee;
   font-size: 13px;
   margin-bottom: 0;
 }
-
 footer .in a {
   color: #1d4e69;
   margin-left: 5px;
 }
-
 footer .in a:hover {
   color: #ffffff;
 }
@@ -2864,58 +2768,45 @@ footer .in a:hover {
     padding: 10px;
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
-    -webkit-flex-direction: column;
         -ms-flex-direction: column;
             flex-direction: column;
     -webkit-box-align: center;
-    -webkit-align-items: center;
         -ms-flex-align: center;
             align-items: center;
   }
 }
-
 header {
   background-color: #1a8bcb;
   position: relative;
   -webkit-transition: 0.2s;
-  -o-transition: 0.2s;
   transition: 0.2s;
 }
-
 header nav {
   z-index: 3;
   position: relative;
 }
-
 header nav .container {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-pack: justify;
-  -webkit-justify-content: space-between;
       -ms-flex-pack: justify;
           justify-content: space-between;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
 }
-
 header nav .container #logo {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   font-size: 20px;
   color: #ffffff;
   font-family: "Poppins", sans-serif;
 }
-
 header nav .container #logo img {
   height: 30px;
   width: 30px;
@@ -2924,31 +2815,24 @@ header nav .container #logo img {
   -webkit-box-shadow: 0 2px 0 #ffffff;
   box-shadow: 0 2px 0 #ffffff;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 header nav .container #logo span {
   font-weight: normal;
 }
-
 header nav .container #logo:hover img {
   -webkit-transform: rotate(45deg);
       -ms-transform: rotate(45deg);
           transform: rotate(45deg);
 }
-
 header nav .container ul {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
 }
-
 header nav .container ul li a {
   font-family: "Poppins", sans-serif;
   font-size: 13px;
@@ -2960,14 +2844,11 @@ header nav .container ul li a {
   -webkit-box-shadow: 0 5px 0 #ffffff;
           box-shadow: 0 5px 0 #ffffff;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 header nav .container ul li a:hover {
   background-color: #257cac;
   -webkit-box-shadow: 0 2px 0 #ffffff;
@@ -2976,7 +2857,6 @@ header nav .container ul li a:hover {
   -ms-transform: translateY(3px);
       transform: translateY(3px);
 }
-
 header nav .container ul li a.social {
   width: 15px;
   height: 15px;
@@ -2986,7 +2866,6 @@ header nav .container ul li a.social {
   display: block;
   position: relative;
 }
-
 header nav .container ul li a.social svg {
   height: 20px;
   width: 20px;
@@ -2994,15 +2873,12 @@ header nav .container ul li a.social svg {
   top: 3px;
   left: 4px;
 }
-
 header nav .container ul li a.social:hover {
   fill: blue;
 }
-
 header nav .container ul li + li {
   margin-left: 10px;
 }
-
 header nav .container .toggle_menu, header nav .container .toggle_menu_wheel {
   display: none;
   padding: 10px 10px;
@@ -3014,17 +2890,14 @@ header nav .container .toggle_menu, header nav .container .toggle_menu_wheel {
   height: 37px;
   width: 37px;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 header nav .container .toggle_menu .bars, header nav .container .toggle_menu_wheel .bars {
   width: 16px;
   height: 12px;
   padding: 5px;
   position: relative;
 }
-
 header nav .container .toggle_menu .bars span, header nav .container .toggle_menu_wheel .bars span {
   width: 100%;
   height: 3px;
@@ -3037,29 +2910,24 @@ header nav .container .toggle_menu .bars span, header nav .container .toggle_men
           transform-origin: right;
   -webkit-transition: opacity 0.3s ease-in-out, -webkit-transform 0.3s cubic-bezier(0.86, 0, 0.07, 1);
   transition: opacity 0.3s ease-in-out, -webkit-transform 0.3s cubic-bezier(0.86, 0, 0.07, 1);
-  -o-transition: transform 0.3s cubic-bezier(0.86, 0, 0.07, 1), opacity 0.3s ease-in-out;
   transition: transform 0.3s cubic-bezier(0.86, 0, 0.07, 1), opacity 0.3s ease-in-out;
   transition: transform 0.3s cubic-bezier(0.86, 0, 0.07, 1), opacity 0.3s ease-in-out, -webkit-transform 0.3s cubic-bezier(0.86, 0, 0.07, 1);
 }
-
 header nav .container .toggle_menu .bars span:nth-child(1), header nav .container .toggle_menu_wheel .bars span:nth-child(1) {
   -webkit-transform: translate(0, -6px);
       -ms-transform: translate(0, -6px);
           transform: translate(0, -6px);
 }
-
 header nav .container .toggle_menu .bars span:nth-child(2), header nav .container .toggle_menu_wheel .bars span:nth-child(2) {
   -webkit-transform: scaleX(0.85);
       -ms-transform: scaleX(0.85);
           transform: scaleX(0.85);
 }
-
 header nav .container .toggle_menu .bars span:nth-child(3), header nav .container .toggle_menu_wheel .bars span:nth-child(3) {
   -webkit-transform: scaleX(0.7) translate(0, 6px);
       -ms-transform: scaleX(0.7) translate(0, 6px);
           transform: scaleX(0.7) translate(0, 6px);
 }
-
 header nav .container .toggle_menu img, header nav .container .toggle_menu_wheel img {
   height: 20px;
   width: 20px;
@@ -3068,7 +2936,6 @@ header nav .container .toggle_menu img, header nav .container .toggle_menu_wheel
   -webkit-box-shadow: 0 2px 0 #ffffff;
   box-shadow: 0 2px 0 #ffffff;
 }
-
 header nav .container .toggle_menu:hover, header nav .container .toggle_menu_wheel:hover {
   background-color: #257cac;
   -webkit-box-shadow: 0 2px 0 #ede7b3;
@@ -3077,11 +2944,9 @@ header nav .container .toggle_menu:hover, header nav .container .toggle_menu_whe
   -ms-transform: translateY(3px);
       transform: translateY(3px);
 }
-
 header nav .container .toggle_menu_wheel {
   padding: 3px 8px;
 }
-
 header #truck {
   display: block;
   margin: auto;
@@ -3090,7 +2955,6 @@ header #truck {
   position: relative;
   z-index: 3;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 
@@ -3114,19 +2978,15 @@ header #truck {
     padding: 0;
   }
 }
-
 @media only screen and (max-width: 500px) {
   header #truck {
     margin: 70px auto 0;
   }
 }
-
 .magic {
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
-
 .magic.active {
   opacity: 1;
   position: fixed;
@@ -3138,62 +2998,49 @@ header #truck {
   right: 0;
   z-index: 1;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
 }
-
 .magic.active nav {
   width: 100%;
 }
-
 .magic.active nav .container {
   /*                 flex-direction: column; */
 }
-
 .magic.active nav .container #logo img {
   height: 50px;
   width: 50px;
   margin: 0 0 20px;
 }
-
 .magic.active nav .container #logo span {
   display: none;
 }
-
 .magic.active nav .container ul {
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
       -ms-flex-direction: column;
           flex-direction: column;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   width: 100%;
   display: block !important;
 }
-
 .magic.active nav .container ul li {
   margin: 10px 0;
   width: 100%;
 }
-
 .magic.active nav .container ul li a {
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
   background-color: #257cac;
   padding: 12px 15px;
   font-size: 15px;
 }
-
 .magic.active #truck {
   position: fixed;
   bottom: 0;
@@ -3203,74 +3050,53 @@ header #truck {
 #contact .contact__text p + p {
   margin-top: 8px;
 }
-
 #contact .details .address {
   margin-bottom: 10px;
 }
-
 #contact .socials li a {
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
 }
-
 #contact .socials li a span.icon {
   margin-right: 5px;
   line-height: 0;
 }
-
 #contact .filetodownload {
   margin-top: 20px;
 }
-
 #contact .filetodownload a {
   margin-top: 5px;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
 }
-
 #contact .filetodownload a span.icon {
   margin-right: 5px;
   line-height: 0;
 }
-
-#contact .withform form {
-  /*             .col-xs-6{
-                width: calc((100% - 20px)/2);
-                input[type="text"], input[type="email"]{
-                    width: 100%;
-                }
-            } */
-}
-
 #contact .withform form .row + .row {
   margin-top: 5px;
 }
-
-#contact .withform form input[type="text"],
-#contact .withform form input[type="password"],
-#contact .withform form input[type="date"],
-#contact .withform form input[type="datetime"],
-#contact .withform form input[type="datetime-local"],
-#contact .withform form input[type="month"],
-#contact .withform form input[type="week"],
-#contact .withform form input[type="email"],
-#contact .withform form input[type="number"],
-#contact .withform form input[type="search"],
-#contact .withform form input[type="tel"],
-#contact .withform form input[type="time"],
-#contact .withform form input[type="url"],
+#contact .withform form input[type=text],
+#contact .withform form input[type=password],
+#contact .withform form input[type=date],
+#contact .withform form input[type=datetime],
+#contact .withform form input[type=datetime-local],
+#contact .withform form input[type=month],
+#contact .withform form input[type=week],
+#contact .withform form input[type=email],
+#contact .withform form input[type=number],
+#contact .withform form input[type=search],
+#contact .withform form input[type=tel],
+#contact .withform form input[type=time],
+#contact .withform form input[type=url],
 #contact .withform form textarea {
   -webkit-appearance: none;
   /*                 background-color: white; */
@@ -3289,8 +3115,7 @@ header #truck {
   -webkit-box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
           box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.075);
 }
-
-#contact .withform form input[type="file"] {
+#contact .withform form input[type=file] {
   cursor: pointer;
   font-family: inherit;
   color: rgba(0, 0, 0, 0.75);
@@ -3304,17 +3129,22 @@ header #truck {
   padding: 11px;
   width: 100%;
 }
-
+#contact .withform form {
+  /*             .col-xs-6{
+            width: calc((100% - 20px)/2);
+            input[type="text"], input[type="email"]{
+                width: 100%;
+            }
+        } */
+}
 #contact .withform form .col-xs-12 {
   width: 100%;
 }
-
-#contact .withform form .col-xs-12 input[type="text"],
-#contact .withform form .col-xs-12 input[type="email"],
+#contact .withform form .col-xs-12 input[type=text],
+#contact .withform form .col-xs-12 input[type=email],
 #contact .withform form .col-xs-12 textarea {
   width: 100%;
 }
-
 #contact .withform form .col-xs-6 {
   width: 50%;
   margin-left: 0;
@@ -3330,12 +3160,10 @@ header #truck {
     margin-top: 30px;
   }
 }
-
 #map {
   height: 400px;
   border: 5px solid #1d4e69;
   -webkit-transition: 0.3s;
-  -o-transition: 0.3s;
   transition: 0.3s;
 }
 
@@ -3344,7 +3172,6 @@ header #truck {
     height: 200px;
   }
 }
-
 #who a.button {
   display: block;
   margin: auto;
@@ -3357,21 +3184,17 @@ header #truck {
 #why {
   background-color: #f3f3ee;
 }
-
 #why .thecontent {
   padding: 20px;
   text-align: center;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-orient: vertical;
   -webkit-box-direction: normal;
-  -webkit-flex-direction: column;
       -ms-flex-direction: column;
           flex-direction: column;
 }
-
 #why .thecontent img {
   margin: 0 auto 10px;
   height: 140px;
@@ -3381,11 +3204,9 @@ header #truck {
   -webkit-box-shadow: inset 0 0 5px #000000;
   box-shadow: inset 0 0 5px #000000;
 }
-
 #why .thecontent h2 {
   margin-top: 20px;
 }
-
 #why .thecontent p {
   font-size: 14px;
 }
@@ -3394,11 +3215,9 @@ header #truck {
   #why .thecontent {
     -webkit-box-orient: horizontal;
     -webkit-box-direction: normal;
-    -webkit-flex-direction: row;
         -ms-flex-direction: row;
             flex-direction: row;
     -webkit-box-align: center;
-    -webkit-align-items: center;
         -ms-flex-align: center;
             align-items: center;
     width: 100%;
@@ -3416,12 +3235,10 @@ header #truck {
     margin-top: 10px;
   }
 }
-
 @media only screen and (max-width: 500px) {
   #why .thecontent {
     -webkit-box-orient: vertical;
     -webkit-box-direction: normal;
-    -webkit-flex-direction: column;
         -ms-flex-direction: column;
             flex-direction: column;
   }
@@ -3437,33 +3254,26 @@ header #truck {
     margin-top: 30px;
   }
 }
-
 body.page-404 main {
   height: 100vh;
   background-color: #1a8bcb;
   display: -webkit-box;
-  display: -webkit-flex;
   display: -ms-flexbox;
   display: flex;
   -webkit-box-align: center;
-  -webkit-align-items: center;
       -ms-flex-align: center;
           align-items: center;
   -webkit-box-pack: center;
-  -webkit-justify-content: center;
       -ms-flex-pack: center;
           justify-content: center;
   text-align: center;
 }
-
 body.page-404 main .button {
   margin: 3.2rem auto 0;
 }
-
 body.page-404 main .content {
   z-index: 3;
 }
-
 body.page-404 main .content__text {
   color: #ffffff;
   font-size: 15rem;
@@ -3472,7 +3282,6 @@ body.page-404 main .content__text {
   letter-spacing: 2px;
   margin-bottom: 0;
 }
-
 body.page-404.night main {
-  background-color: #123041;
+  background-color: darken(#1d4e69, 10%);
 }
