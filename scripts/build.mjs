@@ -80,10 +80,7 @@ async function styles() {
 
 async function scripts() {
   const all = await listFiles("src/js");
-  const files = [
-    "src/js/main.js",
-    ...all.filter((f) => f.endsWith(".js") && f !== "src/js/main.js").sort(),
-  ];
+  const files = all.filter((f) => f.endsWith(".js")).sort();
   const bundle = (
     await Promise.all(files.map((f) => readFile(f, "utf8")))
   ).join("\n");
