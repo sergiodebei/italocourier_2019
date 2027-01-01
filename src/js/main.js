@@ -6,11 +6,11 @@ temperatureDegree.textContent = '13'; */
 
 function setRain() {
   colorsky = "#4a7994";
-  $("body").addClass("raining");
-  for (i = 0; i <= 100; i++) {
-    $(".rain-wrapper").append("<div class='rain rain-" + i + "'></div>");
+  document.body.classList.add("raining");
+  for (var i = 0; i <= 100; i++) {
+    forEachEl(".rain-wrapper", function (w) { w.insertAdjacentHTML("beforeend", "<div class='rain rain-" + i + "'></div>"); });
   }
-  $(".lightning").addClass("flashit");
+  forEachEl(".lightning", function (el) { el.classList.add("flashit"); });
 }
 
 function isHome() {
