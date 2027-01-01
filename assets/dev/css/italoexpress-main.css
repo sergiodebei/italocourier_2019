@@ -3271,6 +3271,7 @@ header #truck {
 #contact .withform form input[type="tel"],
 #contact .withform form input[type="time"],
 #contact .withform form input[type="url"],
+#contact .withform form select,
 #contact .withform form textarea {
   -webkit-appearance: none;
   /*                 background-color: white; */
