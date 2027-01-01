@@ -28,6 +28,19 @@
 <meta property='og:site_name' content='{{ site.name }}' />
 <meta property='og:locale' content='{% if function('pll_current_language') == 'it' %}it-IT{% else %}nl-NL{% endif %}' /> 
 
+<!-- Organization -->
+<script type="application/ld+json">
+{{ {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    'name': site.name,
+    'url': site.url,
+    'telephone': options.phone,
+    'email': options.email,
+    'address': options.address
+}|json_encode|raw }}
+</script>
+
 <!-- Twitter Card -->
 {# <meta name='twitter:title' content='{{ post.title|default(site.name) }}' />
 <meta name='twitter:description' content='{{ site.description }}' />
