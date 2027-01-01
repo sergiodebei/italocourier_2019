@@ -66,7 +66,6 @@ class StarterSite extends TimberSite {
         $context['site']->assets = './assets/';
         $context['site']->is_home = is_front_page();
         $context['options'] = get_fields('options');
-        // $context['currentlanguage'] = pll_current_language();
         return $context;
     }
 
