@@ -1,15 +1,16 @@
-{% set shareImage = site.url ~ '/wp-content/uploads/' ~ post.thumbnail.file %}
+{% set shareImage = post.thumbnail.src %}
 {% set defaultImage = options.website_image.sizes.large %}
+{% set pageDescription = post.post_excerpt|default(post.content)|striptags|trim|slice(0, 160)|default(site.description) %}
 
 <!-- Standard -->
-<meta name='description' content='{{ site.description }}'>
+<meta name='description' content='{{ pageDescription }}'>
 {# <meta name='keywords' content='{{ metadata.siteKeywords }}'>#}
-<meta name='author' content='Italo Express'> 
-<link rel="canonical" href="{{ site.url }}">
+<meta name='author' content='Italo Express'>
+<link rel="canonical" href="{{ post.link|default(site.url) }}">
 
 <!-- Schema.org -->
 <meta itemprop='name' content='{{ site.name }}'>
-<meta itemprop='description' content='{{ site.description }}'>
+<meta itemprop='description' content='{{ pageDescription }}'>
 <meta itemprop='url' content='{{ site.url }}'>
 {# <meta itemprop='keywords' content='{{ metadata.siteKeywords }}'>#}
 <meta itemprop='image' content='{{ shareImage|default(defaultImage) }}'>
@@ -18,13 +19,13 @@
 
 <!-- OpenGraph -->
 <meta property='og:title' content='{{ post.title|default(site.name) }}'>
-<meta property='og:description' content='{{ site.description }}'>
+<meta property='og:description' content='{{ pageDescription }}'>
 {# <meta property='og:image' content='{{ shareImage|default(defaultImage) }}'/> #}
 <meta property='og:image' content='{{ defaultImage }}'/>
 <meta property='og:image:width' content='1596'/>
 <meta property='og:image:height' content='1050'/>
 <meta property='og:type' content='website'>
-<meta property='og:url' content='{{ site.url }}'>
+<meta property='og:url' content='{{ post.link|default(site.url) }}'>
 <meta property='og:site_name' content='{{ site.name }}' />
 <meta property='og:locale' content='{% if function('pll_current_language') == 'it' %}it-IT{% else %}nl-NL{% endif %}' /> 
 
